@@ -17,7 +17,6 @@
         <span class="contact-item"><span class="contact-label">SĐT:</span> 0368867450</span>
         <span class="contact-item"><span class="contact-label">Email:</span> <a href="mailto:cquyet033@gmail.com">cquyet033@gmail.com</a></span>
         <span class="contact-item"><span class="contact-label">Địa chỉ:</span> Mỹ Đình, Hà Nội</span>
-        <span class="contact-item"><span class="contact-label">Ngày sinh:</span> 15/09/2003</span>
         <span class="contact-item"><span class="contact-label">Portfolio:</span> <a href="https://cquyet033.github.io">cquyet033.github.io</a></span>
         <span class="contact-item"><span class="contact-label">GitLab:</span> <a href="https://gitlab.com/cquyet033">gitlab.com/cquyet033</a></span>
       </div>
@@ -33,9 +32,9 @@
     <section aria-labelledby="sec-skills">
       <h2 id="sec-skills">Kỹ năng</h2>
       <div class="skills-list">
-        <div class="skill-row"><strong>Ngôn ngữ &amp; Nền tảng:</strong> C#, OOP, Cấu trúc dữ liệu &amp; Giải thuật, Design Patterns (State Machine, Observer, Object Pooling), Assembly Definitions, NUnit &amp; PlayMode Testing.</div>
+        <div class="skill-row"><strong>Ngôn ngữ &amp; Nền tảng:</strong> C#, OOP, Cấu trúc dữ liệu &amp; Giải thuật, Design Patterns (State Machine, Observer, Object Pooling), Assembly Definitions, Typed Event Bus.</div>
         <div class="skill-row"><strong>Unity Engine:</strong> Unity 6 LTS, URP (2D/3D), UI Toolkit (UXML/USS), uGUI, 2D/3D Physics, ScriptableObjects, Cinemachine, Animator, NavMesh, OpenXR &amp; XR Interaction Toolkit.</div>
-        <div class="skill-row"><strong>Backend &amp; Công cụ:</strong> Supabase, Firebase Analytics, Unity IAP, Unity Localization, Git / GitLab, viết tool Unity Editor, build Android IL2CPP (<code>.aab</code>), Blender (cơ bản).</div>
+        <div class="skill-row"><strong>Backend &amp; Công cụ:</strong> Supabase, Firebase Analytics, Unity IAP, Unity Localization, Git / GitLab, build Android IL2CPP (<code>.aab</code>), Blender (cơ bản).</div>
       </div>
     </section>
 
@@ -55,9 +54,9 @@
             <strong>2D Mobile Puzzle (Android)</strong> | Unity 6, C#, 2D URP, UI Toolkit, Unity IAP, Blender
           </div>
           <ul class="bullet-list">
-            <li>Tách logic gameplay sang các assembly thuần C# và kiểm thử các cơ chế cốt lõi bằng 64 bài NUnit test.</li>
+            <li>Tách logic gameplay sang các assembly thuần C# giao tiếp qua command/event để độc lập với phần hiển thị.</li>
             <li>Phát triển lối chơi băng chuyền bắn khối, giao diện UI Toolkit và hệ thống lưu/tải JSON cục bộ.</li>
-            <li>Viết script Unity Editor tự động chuyển ảnh pixel PNG thành 100 màn chơi định dạng JSON.</li>
+            <li>Xây dựng hệ thống tải màn chơi từ dữ liệu JSON cho 100 màn gồm 5 chướng ngại, 3 booster và bộ sưu tập tranh pixel.</li>
             <li>Dùng <code>ObjectPool&lt;T&gt;</code> giữ 60 FPS trên Android, tích hợp Unity IAP/GDPR và xuất bản build <code>.aab</code> 57 MB.</li>
           </ul>
         </article>
@@ -78,7 +77,7 @@
             <li>Phát triển gameplay phòng thủ tháp VR, nâng cấp tháp 3 bậc và 8 vũ khí góc nhìn thứ nhất cùng nhóm đồ án.</li>
             <li>Xây dựng hệ thống menu 9-slice, thư viện quái/tháp, bảng chọn vũ khí trên cổ tay và đa ngôn ngữ VI/EN.</li>
             <li>Tích hợp Supabase đồng bộ lưu game, đăng nhập Meta Quest / SteamVR, cửa hàng local-first và Firebase Analytics.</li>
-            <li>Giảm cấp phát bộ nhớ mỗi khung hình để chạy mượt trong VR và làm chế độ chuột + bàn phím để test trong Editor.</li>
+            <li>Giảm cấp phát bộ nhớ mỗi khung hình bằng raycast không tạo rác và hit-flash <code>MaterialPropertyBlock</code> cho VR 90Hz.</li>
           </ul>
         </article>
 
@@ -97,7 +96,7 @@
           <ul class="bullet-list">
             <li>Xây dựng cơ chế bơi 3D, tiêu hao Oxy theo độ sâu, kỹ năng lướt/bom khói và AI cá mập (HFSM) qua 12 màn chơi.</li>
             <li>Thay cách gọi Reflection bằng event bus có kiểu rõ ràng và dùng <code>OverlapSphereNonAlloc</code> cho hút vàng.</li>
-            <li>Tạo 6 màn UI Toolkit, khung xem thợ lặn 3D bằng <code>RenderTexture</code> và script Editor render icon trang bị 3D.</li>
+            <li>Tạo 6 màn UI Toolkit, khung xem thợ lặn 3D bằng <code>RenderTexture</code> và xưởng nâng cấp trang bị.</li>
             <li>Tối ưu cảnh 3D bằng LOD, Occlusion Culling và SRP Batcher để giữ khung hình ổn định.</li>
           </ul>
           <div class="project-links">

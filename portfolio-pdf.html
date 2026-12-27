@@ -21,13 +21,13 @@
         <div class="kicker">Intern Unity Developer · Hanoi, Vietnam</div>
         <h1>CHAU HUU QUYET</h1>
         <p class="lead">
-          Final-year Game Programming student at <strong>FPT Polytechnic College</strong> (GPA <strong>3.67 / 4.0</strong>). Here are 3 playable Unity 6 projects I built across 2D mobile, OpenXR VR, and 3D survival, covering gameplay systems, UI Toolkit, performance work, and automated tests.
+          Final-year Game Programming student at <strong>FPT Polytechnic College</strong> (GPA <strong>3.67 / 4.0</strong>). Here are 3 playable Unity 6 projects I built across 2D mobile, OpenXR VR, and 3D survival, covering gameplay systems, UI Toolkit, optimization, and Android/VR builds.
         </p>
 
         <div class="ledger">
           <div class="ledger-item"><small>Core Focus</small><strong>Unity 6 · C# · UI Toolkit</strong></div>
-          <div class="ledger-item"><small>Platforms</small><strong>Android 2D/3D · VR &amp; PC</strong></div>
-          <div class="ledger-item"><small>Testing</small><strong>64 NUnit · PlayMode UI &amp; E2E</strong></div>
+          <div class="ledger-item"><small>Platforms</small><strong>Android 2D/3D · OpenXR VR</strong></div>
+          <div class="ledger-item"><small>Projects</small><strong>3 Complete Unity 6 Games</strong></div>
           <div class="ledger-item"><small>Education</small><strong>FPT Poly · GPA 3.67 / 4.0</strong></div>
         </div>
 
@@ -41,7 +41,7 @@
         <div class="cover-stack">
           <div class="print-frame">
             <img src="assets/tran-yeu-viet-su/02_fps_crossbow_combat.webp" alt="Tran Yeu Viet Su First-Person Combat" />
-            <div class="print-cap"><span>02 · Tran Yeu Viet Su</span><span>VR + PC Mode</span></div>
+            <div class="print-cap"><span>02 · Tran Yeu Viet Su</span><span>OpenXR VR</span></div>
           </div>
           <div class="print-frame print-frame--contain">
             <img src="assets/treasurediver/01_main_menu_hub.webp" alt="Treasure Diver 3D Lobby" />
@@ -57,7 +57,7 @@
 
     <div class="slide-footer">
       <span>CHAU HUU QUYET · INTERN UNITY DEVELOPER</span>
-      <span>IN-ENGINE SCREENSHOTS CAPTURED IN UNITY 6 PLAYMODE</span>
+      <span>IN-ENGINE GAMEPLAY SCREENSHOTS · UNITY 6</span>
     </div>
   </section>
 
@@ -97,25 +97,25 @@
             <li>Split the codebase into 5 Assembly Definitions with a pure C# simulation core (<code>noEngineReferences</code>) communicating through commands and events.</li>
             <li>Built 5 gimmicks, 3 boosters, 5 artwork albums, win-streak bonuses, offline daily challenges, colorblind symbol and reduce-motion toggles, and SHA-256 JSON saves (v1 to v5).</li>
             <li>Wrote a PNG-to-JSON tool generating 100 solver-verified levels; added 160ms input buffering, trauma camera shake, hit-stop, 6-voice pooled stereo SFX, and 3-stem adaptive BGM (<code>PlayScheduled</code>).</li>
-            <li>Integrated UMP GDPR, ad frequency caps, and Unity IAP (5 SKUs); kept 60 FPS via chunked preloading and <code>ObjectPool&lt;T&gt;</code>, backed by 64 NUnit tests and PlayMode UI runs before building a 57.03 MB <code>.aab</code>.</li>
+            <li>Integrated UMP GDPR, ad frequency caps, and Unity IAP (5 SKUs); kept 60 FPS via chunked preloading and <code>ObjectPool&lt;T&gt;</code>, shipping a 57.03 MB IL2CPP <code>.aab</code> release build.</li>
           </ul>
         </div>
         <div class="spec-footer">
-          Unity 6 · 2D URP · UI Toolkit · 5 .asmdef · ObjectPool&lt;T&gt; · Adaptive BGM · Unity IAP v7+ · UMP GDPR · SHA-256 Save · NUnit 64 · Blender · IL2CPP AAB
+          Unity 6 · 2D URP · UI Toolkit · 5 .asmdef · ObjectPool&lt;T&gt; · Adaptive BGM · Unity IAP v7+ · UMP GDPR · SHA-256 Save · Blender · IL2CPP AAB
         </div>
       </div>
     </div>
 
     <div class="slide-footer">
       <span>CRITTER PIXEL FLOW · ANDROID RELEASE BUILD (.AAB 57.03 MB)</span>
-      <span>1080×1920 UNITY PLAYMODE CAPTURES</span>
+      <span>1080×1920 IN-ENGINE CAPTURES</span>
     </div>
   </section>
 
   <!-- PAGE 3 -->
   <section class="slide">
     <div class="slide-header">
-      <span class="eyebrow">02 / VR Tower Defense &amp; PC Playtest (Capstone)</span>
+      <span class="eyebrow">02 / VR Tower Defense (Capstone Project)</span>
       <span class="page-tag">03 / 04</span>
     </div>
 
@@ -142,23 +142,23 @@
           <div class="meta-line">Unity Developer (Systems, UI &amp; Gameplay) · 06–12/2026</div>
           <h2>Tran Yeu Viet Su - VietVR Defense</h2>
           <p class="desc-sm">
-            Vietnamese-mythology VR tower defense with first-person weapons, featuring 9-slice fantasy UI, 3-tier tower upgrades, 90Hz VR optimization, and a full PC playtest mode.
+            Vietnamese-mythology VR tower defense with first-person weapons, featuring 9-slice fantasy UI, 3-tier tower upgrades, VR comfort options, and 90Hz optimization.
           </p>
           <ul class="bullets">
             <li>Integrated Supabase cloud saves and dual currency, auto-login on Meta Quest, SteamVR, and OTP, a local-first shop with category filters, full VI/EN localization, and Firebase Analytics.</li>
             <li>Rebuilt 9-slice UI across campaign select, boss tips, a 9-enemy RPG stat library, player ranks, a 2-row wrist weapon wheel (8 weapons), and VR comfort toggles with fade-blink transitions.</li>
-            <li>Added a combo momentum buff (+30% tower speed, +18% weapon damage), in-place 3-tier tower upgrades, 3D upgrade tooltips, per-stage waves, and non-allocating hit-flash via <code>MaterialPropertyBlock</code>.</li>
-            <li>Cleaned up 90Hz VR hot paths (<code>SphereCastNonAlloc</code>, Meta ISDK fixes) and built an automatic mouse/keyboard PC playtest rig for all 8 weapons and 4 boss fights.</li>
+            <li>Added a combo momentum buff (+30% tower speed, +18% weapon damage), in-place 3-tier tower upgrades, 3D upgrade tooltips, per-stage waves, and 5-level VR haptic feedback.</li>
+            <li>Optimized 90Hz VR performance using <code>SphereCastNonAlloc</code>, <code>MaterialPropertyBlock</code> hit-flash, and resolving Meta ISDK canvas memory leaks across all 4 boss stages.</li>
           </ul>
         </div>
         <div class="spec-footer">
-          Unity 6 (6000.3.10f1) · URP · OpenXR · XR Interaction Toolkit · PC Playtest Rig · MaterialPropertyBlock · Supabase · Firebase · Localization
+          Unity 6 (6000.3.10f1) · URP · OpenXR · XR Interaction Toolkit · Meta Quest &amp; SteamVR · MaterialPropertyBlock · Supabase · Firebase · Localization
         </div>
       </div>
     </div>
 
     <div class="slide-footer">
-      <span>TRAN YEU VIET SU · META QUEST, STEAMVR &amp; PC PLAYTEST</span>
+      <span>TRAN YEU VIET SU · META QUEST &amp; STEAMVR (OPENXR)</span>
       <span>CAPSTONE PROJECT · FPT POLYTECHNIC COLLEGE</span>
     </div>
   </section>
@@ -199,7 +199,7 @@
             <li>Built 4 distinct ocean biomes with depth-based oxygen and fog, 5 HFSM shark archetypes, Hydro-Dash (perfect-dodge bullet-time &amp; i-frames), Smoke Bomb, thermal oxygen vents, and pry-open abyss vaults.</li>
             <li>Replaced reflection with a typed event bus; added non-allocating coin pickup (<code>OverlapSphereNonAlloc</code>), directional shark sonar, depth-driven low-pass audio, gear perks, 12 collectibles, and 4 risk contracts.</li>
             <li>Shared a transparent <code>RenderTexture</code> 3D diver preview across the lobby and workshop, and wrote Unity Editor scripts to bake 20 alpha-masked 3D gear icons, an app icon, and 7 backdrops in URP.</li>
-            <li>Unified 6 UI Toolkit screens, loading, and tutorials with automated PlayMode E2E and click tests, plus LOD, Occlusion Culling, and SRP Batcher setup.</li>
+            <li>Unified 6 UI Toolkit screens, loading screen, and interactive tutorials, and optimized 3D underwater scenes with LOD, Occlusion Culling, GPU Instancing, and SRP Batcher.</li>
           </ul>
         </div>
         <div class="spec-footer">
@@ -211,7 +211,7 @@
 
     <div class="slide-footer">
       <span>TREASURE DIVER · DEEP-SEA EXPEDITION</span>
-      <span>UNITY 6000.0.26f1 · PLAYMODE UI, CLICK &amp; E2E TESTS PASS</span>
+      <span>UNITY 6000.0.26f1 · URP 3D &amp; UI TOOLKIT</span>
     </div>
   </section>
 </body>

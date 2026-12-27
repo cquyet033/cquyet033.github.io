@@ -12,17 +12,17 @@
       { label: "Role", value: "Solo Developer" },
       { label: "Engine", value: "Unity 6 (6000.3.18f1) · 2D URP" },
       { label: "Structure", value: "5 Assembly Definitions (Pure C# Core)" },
-      { label: "Testing", value: "64 NUnit EditMode · PlayMode UI Tests" },
+      { label: "Key Systems", value: "Conveyor Loop · 100 Levels · IAP" },
       { label: "Build", value: "Android Release .aab (57.03 MB, IL2CPP)" }
     ],
     highlights: [
-      "Split the project into 5 Assembly Definitions with a pure C# simulation core (<code>noEngineReferences</code>) communicating through commands and events, running 64 NUnit tests outside Unity.",
+      "Split the project into 5 Assembly Definitions with a pure C# simulation core (<code>noEngineReferences</code>) communicating through commands and events to keep logic decoupled from Unity views.",
       "Built 5 gimmicks, 3 boosters, 5 pixel-art albums, win-streak bonuses, offline daily challenges, colorblind symbol and reduce-motion accessibility options, plus SHA-256 JSON saves (v1 to v5).",
       "Wrote a PNG-to-JSON level tool generating 100 solver-verified levels; added 160ms input buffering, trauma camera shake, hit-stop, 6-voice pooled stereo SFX, and 3-stem adaptive BGM synced with <code>PlayScheduled</code>.",
       "Integrated UMP GDPR consent, ad frequency caps, and Unity IAP (5 Google Play Billing v7+ SKUs). Kept 60 FPS with chunked preloading and <code>ObjectPool&lt;T&gt;</code>, then built a 57.03 MB IL2CPP <code>.aab</code>."
     ],
     stackText:
-      "Unity 6 · 2D URP · UI Toolkit (UXML/USS) · 5 .asmdef · ObjectPool<T> · Adaptive BGM · Unity IAP v7+ · UMP GDPR · SHA-256 Save · NUnit 64 · Blender · IL2CPP AAB",
+      "Unity 6 · 2D URP · UI Toolkit (UXML/USS) · 5 .asmdef · ObjectPool<T> · Adaptive BGM · Unity IAP v7+ · UMP GDPR · SHA-256 Save · Blender · IL2CPP AAB",
     gallery: [
       { src: "assets/critter-pixel-flow/01_home.webp", title: "Home Screen", desc: "2D cel-shaded home hub with the cat mascot holding the current 56×56 pixel artwork card." },
       { src: "assets/critter-pixel-flow/02_gameplay.webp", title: "Conveyor Shooter Gameplay", desc: "Two-row top HUD, rounded perimeter conveyor belt, 5-slot waiting dock, and pooled projectiles at 60 FPS." },
@@ -39,25 +39,25 @@
     id: "tran-yeu-viet-su",
     category: "vr",
     layout: "landscape",
-    kicker: "Capstone Project · VR Tower Defense & PC Playtest · 06/2026 – 12/2026",
+    kicker: "Capstone Project · VR Tower Defense · 06/2026 – 12/2026",
     title: "Tran Yeu Viet Su - VietVR Defense",
     tagline:
-      "A Vietnamese-mythology VR tower defense game with first-person weapons, featuring 9-slice fantasy UI, 3-tier tower upgrades, 90Hz VR performance fixes, and a full PC playtest mode.",
+      "A Vietnamese-mythology VR tower defense game with first-person weapons, featuring 9-slice fantasy UI, 3-tier tower upgrades, VR comfort options, and 90Hz performance optimization.",
     specs: [
       { label: "Role", value: "Unity Developer (Systems, UI & Gameplay)" },
       { label: "Engine", value: "Unity 6 (6000.3.10f1) · URP · OpenXR" },
-      { label: "Platforms", value: "Meta Quest 2/3/Pro · SteamVR · PC Playtest" },
+      { label: "Platforms", value: "Meta Quest 2/3/Pro · SteamVR" },
       { label: "Backend", value: "Supabase SDK · Meta/Steam Auth · Firebase" },
-      { label: "Testing", value: "Automated PlayMode Runtime & UI Checks" }
+      { label: "Key Systems", value: "8 VR Weapons · 3-Tier Towers · 4 Bosses" }
     ],
     highlights: [
       "Integrated Supabase for player profiles and dual-currency sync, automatic login for Meta Quest, SteamVR, and OTP, a local-first shop with category filters, full VI/EN Unity Localization, and Firebase Analytics.",
       "Rebuilt 9-slice UI across the campaign map (boss counter tips, I–IV stage buttons), a 9-enemy RPG stat library, player ranks, a 2-row wrist weapon wheel (8 weapons), and VR comfort settings with fade-blink transitions.",
-      "Added a combat momentum buff (+30% tower speed, +18% weapon damage), in-place 3-tier tower upgrades with 3D tooltips, per-stage waves, a next-wave preview HUD, and non-allocating hit-flash via <code>MaterialPropertyBlock</code>.",
-      "Optimized 90Hz VR hot paths (<code>SphereCastNonAlloc</code>, fixed Meta ISDK canvas leaks) and built an automatic mouse/keyboard PC playtest rig supporting all 8 weapons and 4 boss fights."
+      "Added a combat momentum buff (+30% tower speed, +18% weapon damage), in-place 3-tier tower upgrades with 3D tooltips, per-stage waves, a next-wave preview HUD, and 5-level VR haptic feedback.",
+      "Optimized 90Hz VR performance using <code>SphereCastNonAlloc</code>, non-allocating hit-flash via <code>MaterialPropertyBlock</code>, and resolving Meta ISDK canvas memory leaks across all 4 boss stages."
     ],
     stackText:
-      "Unity 6 · URP · OpenXR · XR Interaction Toolkit · VR Fade-Blink · PC Playtest Rig · MaterialPropertyBlock · Supabase · Firebase · Unity Localization",
+      "Unity 6 · URP · OpenXR · XR Interaction Toolkit · Meta Quest & SteamVR · VR Fade-Blink · MaterialPropertyBlock · Supabase · Firebase · Unity Localization",
     gallery: [
       { src: "assets/tran-yeu-viet-su/01_vr_combat.webp", title: "VR Tabletop Defense (Vu Lan Temple)", desc: "Real-time tabletop defense with guardian towers, enemy waves, and spell effects." },
       { src: "assets/tran-yeu-viet-su/02_fps_crossbow_combat.webp", title: "First-Person Crossbow Combat", desc: "Aiming and firing the 3D crossbow alongside deployed guardian towers during a live wave." },
@@ -87,16 +87,16 @@
       { label: "Engine", value: "Unity 6 (6000.0.26f1) · URP 3D" },
       { label: "Architecture", value: "Runtime Loader · Typed Event Bus" },
       { label: "Gameplay & 3D", value: "4 Biomes · Live 3D Lobby · HFSM" },
-      { label: "Testing", value: "PlayMode UI, Click & E2E Tests" }
+      { label: "Key Systems", value: "12 Levels · 5 Shark AI · 3D Workshop" }
     ],
     highlights: [
       "Built 12 levels across 4 underwater biomes with depth-based oxygen and fog, 5 HFSM shark archetypes, Hydro-Dash (perfect-dodge bullet-time & i-frames), Smoke Bomb, thermal oxygen vents, pry-open abyss vaults, and an independent ascend button.",
       "Replaced reflection lookups with a runtime loader and strongly-typed event bus; added non-allocating coin pickup (<code>OverlapSphereNonAlloc</code>), directional shark sonar, depth-driven low-pass audio, gear passive perks, 12 collectibles, and 4 risk contracts.",
       "Shared a transparent <code>RenderTexture</code> 3D diver preview across the live lobby and workshop, and wrote Unity Editor scripts to bake 20 alpha-masked 3D gear icons, a 1024×1024 app icon, and 7 3D backdrops in URP.",
-      "Unified 6 UI Toolkit screens, boot loading, and tutorial overlays with automated PlayMode E2E and click raycast tests, plus LOD, Occlusion Culling, GPU Instancing, and SRP Batcher optimization."
+      "Unified 6 UI Toolkit screens, boot loading, and interactive tutorial overlays, and optimized 3D scenes with LOD, Occlusion Culling, GPU Instancing, and SRP Batcher."
     ],
     stackText:
-      "Unity 6 · URP 3D · UI Toolkit (9-Slice) · RenderTexture · URP Editor Baking · Cinemachine 3 · UnityHFSM · Dynamic Low-Pass Audio · PlayMode E2E Tests",
+      "Unity 6 · URP 3D · UI Toolkit (9-Slice) · RenderTexture · URP Editor Baking · Cinemachine 3 · UnityHFSM · Dynamic Low-Pass Audio · LOD & SRP Batcher",
     gallery: [
       { src: "assets/treasurediver/03_gameplay_hud_action.webp", title: "Underwater HUD, Threat Arc & Skills", desc: "Directional shark threat arc around the diver, depth fog, Surface Ascend button, Hydro-Dash, and Smoke Bomb." },
       { src: "assets/treasurediver/01_main_menu_hub.webp", title: "Live 3D Home Lobby", desc: "In-engine 3D coral backdrop with a real-time 3D diver preview, equipped gear bar, daily chest, and stage card." },

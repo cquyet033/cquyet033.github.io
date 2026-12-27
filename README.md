@@ -3,7 +3,7 @@
 Interactive portfolio and one-page CV for **Chau Huu Quyet**, Intern Unity Developer.
 
 ## Featured Unity 6 Projects
-1. **Critter Pixel Flow** — 2D Mobile Puzzle (Android, 2D URP, UI Toolkit, Unity IAP, NUnit)
+1. **Critter Pixel Flow** — 2D Mobile Puzzle (Android, 2D URP, UI Toolkit, Unity IAP)
 2. **Tran Yeu Viet Su - VietVR Defense** — VR Tower Defense & First-Person Combat (OpenXR, URP, Supabase, Firebase)
 3. **Treasure Diver: Deep-Sea Expedition** — 3D Underwater Survival & Extraction (URP 3D, UI Toolkit, Cinemachine, UnityHFSM)
 

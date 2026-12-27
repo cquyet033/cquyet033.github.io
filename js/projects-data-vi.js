@@ -12,17 +12,17 @@
       { label: "Vai trò", value: "Solo Developer" },
       { label: "Engine", value: "Unity 6 (6000.3.18f1) · 2D URP" },
       { label: "Tổ chức code", value: "5 Assembly Definitions (Core thuần C#)" },
-      { label: "Kiểm thử", value: "64 NUnit EditMode · PlayMode UI Tests" },
+      { label: "Hệ thống chính", value: "Conveyor Loop · 100 màn · IAP" },
       { label: "Đóng gói", value: "Android Release .aab (57.03 MB, IL2CPP)" }
     ],
     highlights: [
-      "Tách dự án thành 5 Assembly Definitions với lõi mô phỏng thuần C# (<code>noEngineReferences</code>) giao tiếp qua command và event nên chạy được 64 NUnit test độc lập ngoài Unity.",
+      "Tách dự án thành 5 Assembly Definitions với lõi mô phỏng thuần C# (<code>noEngineReferences</code>) giao tiếp qua command và event để độc lập hoàn toàn với phần hiển thị Unity.",
       "Phát triển 5 chướng ngại, 3 booster, 5 album tranh pixel, thưởng chuỗi thắng, thử thách hàng ngày offline, chế độ mù màu/giảm chuyển động và hệ thống lưu JSON v1–v5 kiểm tra mã băm SHA-256.",
       "Viết tool chuyển PNG sang JSON sinh 100 màn đã kiểm tra độ giải được bằng solver; bổ sung đệm thao tác 160ms, rung camera theo trauma, hit-stop, SFX stereo 6 kênh và nhạc nền thích ứng 3 tầng (<code>PlayScheduled</code>).",
       "Tích hợp UMP GDPR, giới hạn tần suất quảng cáo và Unity IAP (5 gói Billing v7+). Giữ ổn định 60 FPS với preload chia lô và <code>ObjectPool&lt;T&gt;</code>, sau đó xuất bản Android IL2CPP <code>.aab</code> 57.03 MB."
     ],
     stackText:
-      "Unity 6 · 2D URP · UI Toolkit (UXML/USS) · 5 .asmdef · ObjectPool<T> · Nhạc thích ứng · Unity IAP v7+ · UMP GDPR · SHA-256 Save · NUnit 64 · Blender · IL2CPP AAB",
+      "Unity 6 · 2D URP · UI Toolkit (UXML/USS) · 5 .asmdef · ObjectPool<T> · Nhạc thích ứng · Unity IAP v7+ · UMP GDPR · SHA-256 Save · Blender · IL2CPP AAB",
     gallery: [
       { src: "assets/critter-pixel-flow/01_home.webp", title: "Màn hình Home", desc: "Giao diện chính 2D cel-shaded với linh vật Mèo Cam ôm thẻ tranh pixel 56×56 hiện tại." },
       { src: "assets/critter-pixel-flow/02_gameplay.webp", title: "Gameplay băng chuyền", desc: "HUD 2 tầng phía trên, băng chuyền bo tròn 4 góc, 5 ô chờ và đạn dùng ObjectPool ở 60 FPS." },
@@ -39,25 +39,25 @@
     id: "tran-yeu-viet-su",
     category: "vr",
     layout: "landscape",
-    kicker: "Đồ án tốt nghiệp · VR Tower Defense & PC Playtest · 06/2026 – 12/2026",
+    kicker: "Đồ án tốt nghiệp · VR Tower Defense · 06/2026 – 12/2026",
     title: "Trấn Yêu Việt Sử - VietVR Defense",
     tagline:
-      "Game VR phòng thủ tháp kết hợp vũ khí góc nhìn thứ nhất chủ đề thần thoại Việt, nâng cấp giao diện 9-slice, nâng cấp tháp 3 bậc, tối ưu 90Hz VR và chế độ test trên PC.",
+      "Game VR phòng thủ tháp kết hợp vũ khí góc nhìn thứ nhất chủ đề thần thoại Việt, nâng cấp giao diện 9-slice, nâng cấp tháp 3 bậc, tùy chọn chống say VR và tối ưu 90Hz.",
     specs: [
       { label: "Vai trò", value: "Unity Developer (Systems, UI & Gameplay)" },
       { label: "Engine", value: "Unity 6 (6000.3.10f1) · URP · OpenXR" },
-      { label: "Nền tảng", value: "Meta Quest 2/3/Pro · SteamVR · PC Playtest" },
+      { label: "Nền tảng", value: "Meta Quest 2/3/Pro · SteamVR" },
       { label: "Backend", value: "Supabase SDK · Meta/Steam Auth · Firebase" },
-      { label: "Kiểm thử", value: "PlayMode Runtime & UI Tests tự động" }
+      { label: "Hệ thống chính", value: "8 Vũ khí VR · Tháp 3 bậc · 4 Boss" }
     ],
     highlights: [
       "Tích hợp Supabase đồng bộ hồ sơ và 2 loại tiền tệ, đăng nhập tự động trên Meta Quest, SteamVR, OTP, cửa hàng local-first có bộ lọc danh mục, song ngữ VI/EN hoàn chỉnh và Firebase Analytics.",
       "Thiết kế lại giao diện 9-slice cho chọn ải (gợi ý Boss, 4 nút I–IV), thư viện chỉ số đủ 9 loại quái và 5 tháp, quân hàm, bảng chọn 8 vũ khí 2 hàng trên cổ tay và tùy chọn fade-blink giảm say VR.",
-      "Thêm cơ chế liên kích (+30% tốc đánh tháp, +18% sát thương vũ khí), nâng cấp tháp 3 bậc kèm tooltip 3D, bộ wave riêng từng màn, thanh xem trước đợt quái kế và hit-flash không tạo rác bằng <code>MaterialPropertyBlock</code>.",
-      "Tối ưu vòng lặp VR 90Hz (<code>SphereCastNonAlloc</code>, xử lý lỗi memory leak Meta ISDK) và làm chế độ test chuột + bàn phím tự bật khi không cắm kính để thử đủ 8 vũ khí và 4 màn Boss."
+      "Thêm cơ chế liên kích (+30% tốc đánh tháp, +18% sát thương vũ khí), nâng cấp tháp 3 bậc kèm tooltip 3D, bộ wave riêng từng màn, thanh xem trước đợt quái kế và rung tay cầm VR 5 mức.",
+      "Tối ưu hiệu năng VR 90Hz bằng <code>SphereCastNonAlloc</code>, hiệu ứng hit-flash không tạo rác bằng <code>MaterialPropertyBlock</code> và xử lý lỗi memory leak Meta ISDK qua đủ 4 màn Boss."
     ],
     stackText:
-      "Unity 6 · URP · OpenXR · XR Interaction Toolkit · VR Fade-Blink · PC Playtest Rig · MaterialPropertyBlock · Supabase · Firebase · Unity Localization",
+      "Unity 6 · URP · OpenXR · XR Interaction Toolkit · Meta Quest & SteamVR · VR Fade-Blink · MaterialPropertyBlock · Supabase · Firebase · Unity Localization",
     gallery: [
       { src: "assets/tran-yeu-viet-su/01_vr_combat.webp", title: "Phòng thủ sa bàn VR (Chùa Vu Lan)", desc: "Chiến đấu trên sa bàn Chùa Vu Lan với các Thần Tướng, đợt quái và hiệu ứng kỹ năng thời gian thực." },
       { src: "assets/tran-yeu-viet-su/02_fps_crossbow_combat.webp", title: "Bắn Nỏ góc nhìn thứ nhất", desc: "Ngắm bắn Nỏ Cây 3D phối hợp cùng đội hình Thần Tướng trực tiếp trong đợt quái." },
@@ -87,16 +87,16 @@
       { label: "Engine", value: "Unity 6 (6000.0.26f1) · URP 3D" },
       { label: "Kiến trúc", value: "Runtime Loader · Typed Event Bus" },
       { label: "Gameplay & 3D", value: "4 Vùng biển · Sảnh 3D · HFSM" },
-      { label: "Kiểm thử", value: "PlayMode UI, Click & E2E Tests" }
+      { label: "Hệ thống chính", value: "12 màn · 5 AI Cá mập · Xưởng 3D" }
     ],
     highlights: [
       "Phát triển 12 màn qua 4 vùng biển riêng biệt với Oxy và sương mù đổi theo độ sâu, 5 loài cá mập AI dùng UnityHFSM, Hydro-Dash (né hoàn hảo làm chậm thời gian), Bom khói, mạch khí oxy, rương cạy mở kích hoạt truy đuổi và nút trồi lên độc lập.",
       "Thay Reflection bằng lớp khởi tạo dịch vụ và event bus có kiểu rõ ràng; thêm hút vàng không tạo rác (<code>OverlapSphereNonAlloc</code>), sonar chỉ hướng cá mập, âm thanh lọc trầm theo độ sâu, nội tại trang bị, 12 cổ vật và 4 hợp đồng rủi ro.",
       "Dùng chung khung xem thợ lặn 3D nền trong suốt (<code>RenderTexture</code>) cho cả sảnh chính và xưởng đồ; viết tool Editor render 20 icon 3D tách nền, app icon 1024×1024 và 7 ảnh nền ngay trong URP.",
-      "Đồng bộ 6 màn UI Toolkit, màn loading và lớp hướng dẫn có PlayMode E2E và click test tự động, tối ưu cảnh 3D bằng LOD, Occlusion Culling, GPU Instancing và SRP Batcher."
+      "Đồng bộ 6 màn UI Toolkit, màn loading và lớp hướng dẫn tương tác; tối ưu cảnh 3D bằng LOD, Occlusion Culling, GPU Instancing và SRP Batcher."
     ],
     stackText:
-      "Unity 6 · URP 3D · UI Toolkit (9-Slice) · RenderTexture · URP Editor Baking · Cinemachine 3 · UnityHFSM · Âm thanh lọc trầm · PlayMode E2E Tests",
+      "Unity 6 · URP 3D · UI Toolkit (9-Slice) · RenderTexture · URP Editor Baking · Cinemachine 3 · UnityHFSM · Âm thanh lọc trầm · LOD & SRP Batcher",
     gallery: [
       { src: "assets/treasurediver/03_gameplay_hud_action.webp", title: "HUD dưới nước, Vòng cảnh báo & Kỹ năng", desc: "Vòng cung cảnh báo cá mập quanh thợ lặn, sương mù theo độ sâu, nút Trồi lên, Hydro-Dash và Bom khói." },
       { src: "assets/treasurediver/01_main_menu_hub.webp", title: "Sảnh chính 3D trực tiếp", desc: "Cảnh san hô 3D render trong URP với thợ lặn 3D mặc đồ thật, thanh trang bị, rương ngày và thẻ chọn màn." },
