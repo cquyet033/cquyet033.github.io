@@ -14,18 +14,20 @@
         <div class="role-title">Intern Unity Developer</div>
       </div>
       <div class="contact-bar" aria-label="Thông tin liên hệ">
-        <span class="contact-item"><span class="contact-label">SĐT:</span> 0368867450</span>
-        <span class="contact-item"><span class="contact-label">Email:</span> <a href="mailto:cquyet033@gmail.com">cquyet033@gmail.com</a></span>
-        <span class="contact-item"><span class="contact-label">Địa chỉ:</span> Mỹ Đình, Hà Nội</span>
-        <span class="contact-item"><span class="contact-label">Portfolio:</span> <a href="https://cquyet033.github.io">cquyet033.github.io</a></span>
-        <span class="contact-item"><span class="contact-label">GitLab:</span> <a href="https://gitlab.com/cquyet033">gitlab.com/cquyet033</a></span>
+        <span class="contact-item">0368867450</span>
+        <span class="sep">|</span>
+        <span class="contact-item"><a href="mailto:cquyet033@gmail.com">cquyet033@gmail.com</a></span>
+        <span class="sep">|</span>
+        <span class="contact-item">Mỹ Đình, Hà Nội</span>
+        <span class="sep">|</span>
+        <span class="contact-item"><span class="contact-label">Portfolio &amp; Demo:</span> <a href="https://cquyet033.github.io">cquyet033.github.io</a></span>
       </div>
     </header>
 
     <section aria-labelledby="sec-summary">
       <h2 id="sec-summary">Giới thiệu</h2>
       <p class="summary-text">
-        Sinh viên năm cuối chuyên ngành Lập trình Game tại Cao đẳng FPT Polytechnic (GPA 3.67/4.0), sẵn sàng thực tập Full-time vị trí Unity Developer. Đã tự phát triển 3 game 2D/3D mobile và VR OpenXR trên Unity 6 (C#), nắm vững OOP, UI Toolkit, tối ưu hiệu năng cơ bản và quy trình build Android.
+        Sinh viên năm cuối ngành Lập trình Game tại Cao đẳng FPT Polytechnic (GPA 3.67/4.0), sẵn sàng thực tập Full-time ngay tại Hà Nội cho vị trí Unity Developer. Đã xây dựng 3 dự án Unity 6 (C#) (1 solo, 2 dự án nhóm) ở mảng Mobile 2D, OpenXR VR và 3D sinh tồn, bao gồm gameplay, UI Toolkit, Editor tool, tối ưu, monetization và đóng gói Android.
       </p>
     </section>
 
@@ -33,8 +35,8 @@
       <h2 id="sec-skills">Kỹ năng</h2>
       <div class="skills-list">
         <div class="skill-row"><strong>Ngôn ngữ &amp; Nền tảng:</strong> C#, OOP, Cấu trúc dữ liệu &amp; Giải thuật, Design Patterns (State Machine, Observer, Object Pooling), Assembly Definitions, Typed Event Bus.</div>
-        <div class="skill-row"><strong>Unity Engine:</strong> Unity 6 LTS, URP (2D/3D), UI Toolkit (UXML/USS), uGUI, 2D/3D Physics, ScriptableObjects, Cinemachine, Animator, NavMesh, OpenXR &amp; XR Interaction Toolkit.</div>
-        <div class="skill-row"><strong>Backend &amp; Công cụ:</strong> Supabase, Firebase Analytics, Unity IAP, Unity Localization, Git / GitLab, build Android IL2CPP (<code>.aab</code>), Blender (cơ bản).</div>
+        <div class="skill-row"><strong>Unity Engine:</strong> Unity 6 LTS, URP (2D/3D), UI Toolkit (UXML/USS), uGUI, Unity Editor Tooling, 2D/3D Physics, ScriptableObjects, Cinemachine 3, DOTween, Animator, NavMesh, OpenXR &amp; XR Interaction Toolkit.</div>
+        <div class="skill-row"><strong>Backend &amp; Công cụ:</strong> Supabase, Firebase Analytics, AdMob (Google Mobile Ads) &amp; UMP GDPR, Unity IAP, Unity Localization, NUnit, Git, build Android IL2CPP (<code>.aab</code>), Blender (cơ bản).</div>
       </div>
     </section>
 
@@ -51,13 +53,13 @@
             <span class="item-date">12/2026</span>
           </div>
           <div class="tech-line">
-            <strong>2D Mobile Puzzle (Android)</strong> | Unity 6, C#, 2D URP, UI Toolkit, Unity IAP, Blender
+            <strong>2D Mobile Puzzle (Android)</strong> | Unity 6, C#, 2D URP, UI Toolkit, AdMob v11.8, Unity IAP, NUnit
           </div>
           <ul class="bullet-list">
-            <li>Tách logic gameplay sang các assembly thuần C# giao tiếp qua command/event để độc lập với phần hiển thị.</li>
-            <li>Phát triển lối chơi băng chuyền bắn khối, giao diện UI Toolkit và hệ thống lưu/tải JSON cục bộ.</li>
-            <li>Xây dựng hệ thống tải màn chơi từ dữ liệu JSON cho 100 màn gồm 5 chướng ngại, 3 booster và bộ sưu tập tranh pixel.</li>
-            <li>Dùng <code>ObjectPool&lt;T&gt;</code> giữ 60 FPS trên Android, tích hợp Unity IAP/GDPR và xuất bản build <code>.aab</code> 57 MB.</li>
+            <li>Tách mã nguồn thành 5 Assembly Definitions với lõi thuần C# (<code>noEngineReferences</code>) giao tiếp qua command/event để độc lập với hiển thị Unity.</li>
+            <li>Xây dựng lối chơi băng chuyền bắn khối, HUD UI Toolkit đối xứng, 5 chướng ngại, 3 booster, 5 album tranh và lưu JSON kiểm tra SHA-256 (v1–v5).</li>
+            <li>Viết Editor tool chuyển PNG sang JSON sinh 100 màn có solver kiểm tra, kèm đệm thao tác 160ms, nhạc thích ứng, 69 NUnit test và 18 PlayMode audit.</li>
+            <li>Tích hợp Google Mobile Ads v11.8 (Rewarded/Interstitial) + UMP GDPR và Unity IAP (5 gói); dùng <code>ObjectPool&lt;T&gt;</code> cho đạn/VFX và build IL2CPP <code>.aab</code> 57 MB.</li>
           </ul>
         </article>
 
@@ -66,7 +68,7 @@
             <div>
               <span class="item-title">Trấn Yêu Việt Sử - VietVR Defense (Đồ án tốt nghiệp)</span>
               <span class="sep">|</span>
-              <span class="item-subtitle">Unity Developer</span>
+              <span class="item-subtitle">Unity Developer (Nhóm 5 người)</span>
             </div>
             <span class="item-date">06/2026 – 12/2026</span>
           </div>
@@ -74,10 +76,10 @@
             <strong>VR Tower Defense &amp; Chiến đấu FPS</strong> | Unity 6, C#, URP, OpenXR, Supabase, Firebase
           </div>
           <ul class="bullet-list">
-            <li>Phát triển gameplay phòng thủ tháp VR, nâng cấp tháp 3 bậc và 8 vũ khí góc nhìn thứ nhất cùng nhóm đồ án.</li>
-            <li>Xây dựng hệ thống menu 9-slice, thư viện quái/tháp, bảng chọn vũ khí trên cổ tay và đa ngôn ngữ VI/EN.</li>
+            <li>Phát triển gameplay phòng thủ tháp VR, nâng cấp tháp 3 bậc tại chỗ, 8 vũ khí FPS và nâng tầm mắt chiến đấu (~1.87m) cho Meta Quest / SteamVR.</li>
+            <li>Chuẩn hóa 79 sprite 9-slice FantasyUI; thiết kế lại bảng 8 vũ khí 2 hàng cổ tay (nền đặc, <code>sortingOrder &gt;= 200</code>), thư viện 9 quái và song ngữ VI/EN.</li>
             <li>Tích hợp Supabase đồng bộ lưu game, đăng nhập Meta Quest / SteamVR, cửa hàng local-first và Firebase Analytics.</li>
-            <li>Giảm cấp phát bộ nhớ mỗi khung hình bằng raycast không tạo rác và hit-flash <code>MaterialPropertyBlock</code> cho VR 90Hz.</li>
+            <li>Giảm cấp phát bộ nhớ mỗi khung hình bằng <code>SphereCastNonAlloc</code>, hit-flash <code>MaterialPropertyBlock</code> và xử lý memory leak Meta ISDK hướng tới VR 90Hz.</li>
           </ul>
         </article>
 
@@ -86,23 +88,19 @@
             <div>
               <span class="item-title">Treasure Diver: Deep-Sea Expedition</span>
               <span class="sep">|</span>
-              <span class="item-subtitle">Main Developer</span>
+              <span class="item-subtitle">Main Developer (Nhóm 2 người)</span>
             </div>
-            <span class="item-date">10/2025 – 12/2026</span>
+            <span class="item-date">10/2025 – 12/2025 (Cập nhật 12/2026)</span>
           </div>
           <div class="tech-line">
-            <strong>3D Sinh tồn &amp; Khai thác kho báu dưới biển</strong> | Unity 6, C#, URP 3D, UI Toolkit, Cinemachine
+            <strong>3D Sinh tồn &amp; Khai thác kho báu dưới biển</strong> | Unity 6, C#, URP 3D, UI Toolkit, Cinemachine 3, DOTween
           </div>
           <ul class="bullet-list">
-            <li>Xây dựng cơ chế bơi 3D, tiêu hao Oxy theo độ sâu, kỹ năng lướt/bom khói và AI cá mập (HFSM) qua 12 màn chơi.</li>
-            <li>Thay cách gọi Reflection bằng event bus có kiểu rõ ràng và dùng <code>OverlapSphereNonAlloc</code> cho hút vàng.</li>
-            <li>Tạo 6 màn UI Toolkit, khung xem thợ lặn 3D bằng <code>RenderTexture</code> và xưởng nâng cấp trang bị.</li>
-            <li>Tối ưu cảnh 3D bằng LOD, Occlusion Culling và SRP Batcher để giữ khung hình ổn định.</li>
+            <li>Xây dựng bơi 3D, Oxy/sương mù theo độ sâu, Hydro-Dash, Bom khói và 5 loài cá mập AI (HFSM) qua 12 màn chơi và 4 vùng biển.</li>
+            <li>Thay gọi Reflection bằng event bus có kiểu rõ ràng; thêm hút vàng <code>OverlapSphereNonAlloc</code>, sonar cá mập 15 Hz không tạo rác và lưu dữ liệu tương thích ngược.</li>
+            <li>Tạo 6 màn UI Toolkit có <code>SafeAreaContainer</code> cho màn hình tai thỏ, khung thợ lặn 3D <code>RenderTexture</code>, Editor baker 20 icon 3D và 43 kiểm thử click UI.</li>
+            <li>Áp dụng LOD, Occlusion Culling, GPU Instancing và SRP Batcher để giảm draw calls và overdraw trong cảnh san hô 3D.</li>
           </ul>
-          <div class="project-links">
-            <span><strong>Source code:</strong> <a href="https://gitlab.com/cquyet033/treasurediver">https://gitlab.com/cquyet033/treasurediver</a></span>
-            <span><strong>Demo:</strong> <a href="https://youtu.be/dvkIm3zEfVY">https://youtu.be/dvkIm3zEfVY</a></span>
-          </div>
         </article>
       </div>
     </section>

@@ -8,24 +8,31 @@
     title: "Critter Pixel Flow",
     tagline:
       "Game giải đố 2D màn hình dọc trên Android (chơi offline) kết hợp băng chuyền bắn khối, 5 ô chờ, giao diện 2D cel-shaded và 100 tranh pixel mở khóa dần.",
+    demoVideo: {
+      src: "assets/videos/critter-pixel-flow-demo.mp4",
+      poster: "assets/critter-pixel-flow/02_gameplay.webp",
+      label: "Xem Demo (60s)",
+      title: "Critter Pixel Flow — Gameplay Demo (60s)",
+      desc: "Quay trực tiếp in-engine: Home, Màn 1–2, Chiến thắng, Album tranh & Màn 40."
+    },
     specs: [
       { label: "Vai trò", value: "Solo Developer" },
       { label: "Engine", value: "Unity 6 (6000.3.18f1) · 2D URP" },
       { label: "Tổ chức code", value: "5 Assembly Definitions (Core thuần C#)" },
-      { label: "Hệ thống chính", value: "Conveyor Loop · 100 màn · IAP" },
+      { label: "QA & Kiểm thử", value: "69 NUnit Tests · 18 PlayMode Audits" },
       { label: "Đóng gói", value: "Android Release .aab (57.03 MB, IL2CPP)" }
     ],
     highlights: [
-      "Tách dự án thành 5 Assembly Definitions với lõi mô phỏng thuần C# (<code>noEngineReferences</code>) giao tiếp qua command và event để độc lập hoàn toàn với phần hiển thị Unity.",
-      "Phát triển 5 chướng ngại, 3 booster, 5 album tranh pixel, thưởng chuỗi thắng, thử thách hàng ngày offline, chế độ mù màu/giảm chuyển động và hệ thống lưu JSON v1–v5 kiểm tra mã băm SHA-256.",
-      "Viết tool chuyển PNG sang JSON sinh 100 màn đã kiểm tra độ giải được bằng solver; bổ sung đệm thao tác 160ms, rung camera theo trauma, hit-stop, SFX stereo 6 kênh và nhạc nền thích ứng 3 tầng (<code>PlayScheduled</code>).",
-      "Tích hợp UMP GDPR, giới hạn tần suất quảng cáo và Unity IAP (5 gói Billing v7+). Giữ ổn định 60 FPS với preload chia lô và <code>ObjectPool&lt;T&gt;</code>, sau đó xuất bản Android IL2CPP <code>.aab</code> 57.03 MB."
+      "<strong>Kiến trúc:</strong> Tách dự án thành 5 Assembly Definitions với lõi mô phỏng thuần C# (<code>noEngineReferences</code>) giao tiếp qua command và event để độc lập hoàn toàn với phần hiển thị Unity.",
+      "<strong>Hệ thống &amp; Polish:</strong> Xây dựng HUD UI Toolkit 2 tầng đối xứng, 5 chướng ngại, 3 booster, 5 album tranh pixel, thưởng chuỗi thắng, thử thách ngày offline, chế độ mù màu/giảm chuyển động và lưu JSON SHA-256 (v1–v5).",
+      "<strong>Tooling &amp; QA:</strong> Viết Editor tool chuyển PNG sang JSON sinh 100 màn có solver kiểm tra; bổ sung đệm thao tác 160ms, rung camera trauma, hit-stop, nhạc nền thích ứng 3 tầng (<code>PlayScheduled</code>), 69 NUnit test và 18 PlayMode audit.",
+      "<strong>Monetization &amp; Build:</strong> Tích hợp Google Mobile Ads v11.8.0 (Rewarded/Interstitial) + UMP GDPR và Unity IAP (5 gói Billing v7+). Pool đạn và VFX bằng <code>ObjectPool&lt;T&gt;</code> cùng preload chia lô, xuất bản Android IL2CPP <code>.aab</code> 57.03 MB."
     ],
     stackText:
-      "Unity 6 · 2D URP · UI Toolkit (UXML/USS) · 5 .asmdef · ObjectPool<T> · Nhạc thích ứng · Unity IAP v7+ · UMP GDPR · SHA-256 Save · Blender · IL2CPP AAB",
+      "Unity 6 · 2D URP · UI Toolkit (UXML/USS) · 5 .asmdef · AdMob v11.8 & UMP GDPR · Unity IAP v7+ · 69 NUnit Tests · ObjectPool<T> · SHA-256 Save · IL2CPP AAB",
     gallery: [
       { src: "assets/critter-pixel-flow/01_home.webp", title: "Màn hình Home", desc: "Giao diện chính 2D cel-shaded với linh vật Mèo Cam ôm thẻ tranh pixel 56×56 hiện tại." },
-      { src: "assets/critter-pixel-flow/02_gameplay.webp", title: "Gameplay băng chuyền", desc: "HUD 2 tầng phía trên, băng chuyền bo tròn 4 góc, 5 ô chờ và đạn dùng ObjectPool ở 60 FPS." },
+      { src: "assets/critter-pixel-flow/02_gameplay.webp", title: "Gameplay băng chuyền", desc: "HUD 2 tầng phía trên, băng chuyền bo tròn 4 góc, 5 ô chờ và đạn dùng ObjectPool<T>." },
       { src: "assets/critter-pixel-flow/03_gimmicks_boosters.webp", title: "Màn 40: Mystery Units & Boosters", desc: "Màn chơi sau có các khối ẩn Mystery cùng 3 booster Extra Dock, Color Bomb và Column Shuffle." },
       { src: "assets/critter-pixel-flow/04_albums.webp", title: "5 Album Tranh Pixel (100 tranh)", desc: "Thư viện theo dõi tiến độ mở khóa 100 tranh pixel và chấm 1–3 sao theo từng màn." },
       { src: "assets/critter-pixel-flow/05_shop_iap.webp", title: "Cửa hàng (Unity IAP, 5 gói)", desc: "Cửa hàng Google Play Billing v7+ hỗ trợ No-Ads, Starter Pack, VIP Bundle và khôi phục giao dịch." },
@@ -42,19 +49,26 @@
     kicker: "Đồ án tốt nghiệp · VR Tower Defense · 06/2026 – 12/2026",
     title: "Trấn Yêu Việt Sử - VietVR Defense",
     tagline:
-      "Game VR phòng thủ tháp kết hợp vũ khí góc nhìn thứ nhất chủ đề thần thoại Việt, nâng cấp giao diện 9-slice, nâng cấp tháp 3 bậc, tùy chọn chống say VR và tối ưu 90Hz.",
+      "Game VR phòng thủ tháp kết hợp vũ khí góc nhìn thứ nhất chủ đề thần thoại Việt, nâng cấp giao diện 9-slice, nâng cấp tháp 3 bậc, tùy chọn chống say VR và tối ưu hướng tới 90Hz.",
+    demoVideo: {
+      src: "assets/videos/tran-yeu-viet-su-demo.mp4",
+      poster: "assets/tran-yeu-viet-su/02_fps_crossbow_combat.webp",
+      label: "Xem Demo (50s)",
+      title: "Trấn Yêu Việt Sử — VR Gameplay Demo (50s)",
+      desc: "Quay trực tiếp VR: Sảnh Chính, Thẻ Bùa 3D, Nâng Cấp Tháp, Chiến Đấu FPS & Bảng Vũ Khí Mới."
+    },
     specs: [
-      { label: "Vai trò", value: "Unity Developer (Systems, UI & Gameplay)" },
+      { label: "Vai trò", value: "Unity Developer (Nhóm 5 người · Systems, UI & Gameplay)" },
       { label: "Engine", value: "Unity 6 (6000.3.10f1) · URP · OpenXR" },
       { label: "Nền tảng", value: "Meta Quest 2/3/Pro · SteamVR" },
       { label: "Backend", value: "Supabase SDK · Meta/Steam Auth · Firebase" },
-      { label: "Hệ thống chính", value: "8 Vũ khí VR · Tháp 3 bậc · 4 Boss" }
+      { label: "Hệ thống chính", value: "79 Sprite 9-Slice · 8 Vũ khí VR · 4 Boss" }
     ],
     highlights: [
-      "Tích hợp Supabase đồng bộ hồ sơ và 2 loại tiền tệ, đăng nhập tự động trên Meta Quest, SteamVR, OTP, cửa hàng local-first có bộ lọc danh mục, song ngữ VI/EN hoàn chỉnh và Firebase Analytics.",
-      "Thiết kế lại giao diện 9-slice cho chọn ải (gợi ý Boss, 4 nút I–IV), thư viện chỉ số đủ 9 loại quái và 5 tháp, quân hàm, bảng chọn 8 vũ khí 2 hàng trên cổ tay và tùy chọn fade-blink giảm say VR.",
-      "Thêm cơ chế liên kích (+30% tốc đánh tháp, +18% sát thương vũ khí), nâng cấp tháp 3 bậc kèm tooltip 3D, bộ wave riêng từng màn, thanh xem trước đợt quái kế và rung tay cầm VR 5 mức.",
-      "Tối ưu hiệu năng VR 90Hz bằng <code>SphereCastNonAlloc</code>, hiệu ứng hit-flash không tạo rác bằng <code>MaterialPropertyBlock</code> và xử lý lỗi memory leak Meta ISDK qua đủ 4 màn Boss."
+      "<strong>Backend &amp; Đăng nhập:</strong> Tích hợp Supabase đồng bộ hồ sơ và 2 loại tiền tệ, đăng nhập tự động trên Meta Quest, SteamVR, OTP, cửa hàng local-first có bộ lọc danh mục, song ngữ VI/EN hoàn chỉnh và Firebase Analytics.",
+      "<strong>UI 9-Slice VR:</strong> Chuẩn hóa 79 sprite 9-slice FantasyUI (sửa 27 lỗi border zero-center); thiết kế lại bảng chọn 8 vũ khí 2 hàng trên cổ tay có nền đặc (<code>sortingOrder &gt;= 200</code>), thư viện 9 quái và tùy chọn fade-blink giảm say VR.",
+      "<strong>Gameplay &amp; Phản hồi:</strong> Nâng tầm mắt chiến đấu (~1.87m) bao quát đủ 5 làn; thêm liên kích (+30% tốc đánh tháp, +18% sát thương vũ khí), nâng cấp tháp 3 bậc kèm tooltip 3D và rung tay cầm VR 5 mức.",
+      "<strong>Tối ưu VR:</strong> Giảm cấp phát GC bằng <code>SphereCastNonAlloc</code>, hiệu ứng hit-flash không tạo rác bằng <code>MaterialPropertyBlock</code> và xử lý lỗi memory leak Meta ISDK qua đủ 4 màn Boss hướng tới VR 90Hz."
     ],
     stackText:
       "Unity 6 · URP · OpenXR · XR Interaction Toolkit · Meta Quest & SteamVR · VR Fade-Blink · MaterialPropertyBlock · Supabase · Firebase · Unity Localization",
@@ -74,29 +88,32 @@
     id: "treasure-diver",
     category: "3d",
     layout: "landscape",
-    kicker: "3D Sinh tồn & Khai thác kho báu · 10/2025 – 12/2026",
+    kicker: "3D Sinh tồn & Khai thác kho báu · 10–12/2025 (Cập nhật 12/2026)",
     title: "Treasure Diver: Deep-Sea Expedition",
     tagline:
-      "Game sinh tồn tìm kho báu 3D gồm 12 màn qua 4 vùng biển có sảnh chính 3D trực tiếp, tool render icon 3D trong URP và kỹ năng thoát vây cá mập.",
-    links: [
-      { label: "Demo YouTube", url: "https://youtu.be/dvkIm3zEfVY", primary: true },
-      { label: "Source GitLab", url: "https://gitlab.com/cquyet033/treasurediver", primary: false }
-    ],
+      "Game sinh tồn tìm kho báu 3D gồm 12 màn qua 4 vùng biển có sảnh chính 3D trực tiếp, UI Toolkit hỗ trợ SafeArea động, tool render icon 3D trong URP và kỹ năng thoát vây cá mập.",
+    demoVideo: {
+      src: "assets/videos/treasure-diver-demo.mp4",
+      poster: "assets/treasurediver/03_gameplay_hud_action.webp",
+      label: "Xem Demo (69s)",
+      title: "Treasure Diver — Gameplay Demo (69s)",
+      desc: "Quay trực tiếp in-engine: Sảnh 3D, Bảng xếp hạng, Xưởng đồ lặn 3D, Lặn kho báu & Chiến thắng 3 sao."
+    },
     specs: [
-      { label: "Vai trò", value: "Main Developer" },
-      { label: "Engine", value: "Unity 6 (6000.0.26f1) · URP 3D" },
-      { label: "Kiến trúc", value: "Runtime Loader · Typed Event Bus" },
-      { label: "Gameplay & 3D", value: "4 Vùng biển · Sảnh 3D · HFSM" },
+      { label: "Vai trò", value: "Main Developer (Nhóm 2 người)" },
+      { label: "Engine", value: "Unity 6 (6000.0.26f1) · URP 3D · DOTween" },
+      { label: "Kiến trúc", value: "Runtime Bootstrap · Typed Event Bus" },
+      { label: "UI & QA", value: "SafeAreaContainer · 43 UI + 22 E2E Tests" },
       { label: "Hệ thống chính", value: "12 màn · 5 AI Cá mập · Xưởng 3D" }
     ],
     highlights: [
-      "Phát triển 12 màn qua 4 vùng biển riêng biệt với Oxy và sương mù đổi theo độ sâu, 5 loài cá mập AI dùng UnityHFSM, Hydro-Dash (né hoàn hảo làm chậm thời gian), Bom khói, mạch khí oxy, rương cạy mở kích hoạt truy đuổi và nút trồi lên độc lập.",
-      "Thay Reflection bằng lớp khởi tạo dịch vụ và event bus có kiểu rõ ràng; thêm hút vàng không tạo rác (<code>OverlapSphereNonAlloc</code>), sonar chỉ hướng cá mập, âm thanh lọc trầm theo độ sâu, nội tại trang bị, 12 cổ vật và 4 hợp đồng rủi ro.",
-      "Dùng chung khung xem thợ lặn 3D nền trong suốt (<code>RenderTexture</code>) cho cả sảnh chính và xưởng đồ; viết tool Editor render 20 icon 3D tách nền, app icon 1024×1024 và 7 ảnh nền ngay trong URP.",
-      "Đồng bộ 6 màn UI Toolkit, màn loading và lớp hướng dẫn tương tác; tối ưu cảnh 3D bằng LOD, Occlusion Culling, GPU Instancing và SRP Batcher."
+      "<strong>Gameplay chính:</strong> Phát triển 12 màn qua 4 vùng biển riêng biệt với Oxy và sương mù đổi theo độ sâu, 5 loài cá mập AI dùng UnityHFSM, Hydro-Dash (né hoàn hảo làm chậm thời gian), Bom khói, mạch khí oxy, rương cạy mở kích hoạt truy đuổi và nút trồi lên độc lập.",
+      "<strong>Kiến trúc &amp; Âm thanh:</strong> Thay Reflection bằng lớp khởi tạo tự động và event bus có kiểu rõ ràng; thêm hút vàng không tạo rác (<code>OverlapSphereNonAlloc</code>), sonar cá mập 15 Hz, âm thanh lọc trầm theo độ sâu và lưu dữ liệu 2 tầng tương thích ngược.",
+      "<strong>3D Preview &amp; Tooling:</strong> Dùng chung khung xem thợ lặn 3D nền trong suốt (<code>RenderTexture</code>) cho cả sảnh chính và xưởng đồ; viết tool Editor render 20 icon 3D tách nền, app icon 1024×1024, 7 ảnh nền URP và tự động quay video demo 1080p60.",
+      "<strong>UI &amp; Kiểm thử:</strong> Xây dựng 6 màn UI Toolkit có <code>SafeAreaContainer</code> cho màn hình tai thỏ, 43 test click UI và 22 kịch bản PlayMode E2E; áp dụng LOD, Occlusion Culling, GPU Instancing và SRP Batcher."
     ],
     stackText:
-      "Unity 6 · URP 3D · UI Toolkit (9-Slice) · RenderTexture · URP Editor Baking · Cinemachine 3 · UnityHFSM · Âm thanh lọc trầm · LOD & SRP Batcher",
+      "Unity 6 · URP 3D · UI Toolkit (SafeAreaContainer) · DOTween · RenderTexture · URP Editor Baking · Cinemachine 3 · UnityHFSM · LOD & SRP Batcher",
     gallery: [
       { src: "assets/treasurediver/03_gameplay_hud_action.webp", title: "HUD dưới nước, Vòng cảnh báo & Kỹ năng", desc: "Vòng cung cảnh báo cá mập quanh thợ lặn, sương mù theo độ sâu, nút Trồi lên, Hydro-Dash và Bom khói." },
       { src: "assets/treasurediver/01_main_menu_hub.webp", title: "Sảnh chính 3D trực tiếp", desc: "Cảnh san hô 3D render trong URP với thợ lặn 3D mặc đồ thật, thanh trang bị, rương ngày và thẻ chọn màn." },

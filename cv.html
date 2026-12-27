@@ -14,18 +14,20 @@
         <div class="role-title">Intern Unity Developer</div>
       </div>
       <div class="contact-bar" aria-label="Contact Information">
-        <span class="contact-item"><span class="contact-label">Phone:</span> 0368867450</span>
-        <span class="contact-item"><span class="contact-label">Email:</span> <a href="mailto:cquyet033@gmail.com">cquyet033@gmail.com</a></span>
-        <span class="contact-item"><span class="contact-label">Location:</span> My Dinh, Hanoi</span>
-        <span class="contact-item"><span class="contact-label">Portfolio:</span> <a href="https://cquyet033.github.io">cquyet033.github.io</a></span>
-        <span class="contact-item"><span class="contact-label">GitLab:</span> <a href="https://gitlab.com/cquyet033">gitlab.com/cquyet033</a></span>
+        <span class="contact-item">0368867450</span>
+        <span class="sep">|</span>
+        <span class="contact-item"><a href="mailto:cquyet033@gmail.com">cquyet033@gmail.com</a></span>
+        <span class="sep">|</span>
+        <span class="contact-item">My Dinh, Hanoi</span>
+        <span class="sep">|</span>
+        <span class="contact-item"><span class="contact-label">Portfolio &amp; Demos:</span> <a href="https://cquyet033.github.io">cquyet033.github.io</a></span>
       </div>
     </header>
 
     <section aria-labelledby="sec-summary">
       <h2 id="sec-summary">Summary</h2>
       <p class="summary-text">
-        Final-year Game Programming student at FPT Polytechnic (GPA 3.67/4.0), available for a full-time Unity Developer Internship. Hands-on experience building 2D/3D mobile and OpenXR VR games in Unity 6 (C#), with solid OOP fundamentals, UI Toolkit, optimization, and Android builds.
+        Final-year Game Programming student at FPT Polytechnic (GPA 3.67/4.0), available immediately for a full-time on-site Unity Developer Internship in Hanoi. Built 3 Unity 6 (C#) games (1 solo, 2 team projects) across 2D mobile, OpenXR VR, and 3D survival, covering gameplay systems, UI Toolkit, Editor tooling, optimization, monetization, and Android builds.
       </p>
     </section>
 
@@ -33,8 +35,8 @@
       <h2 id="sec-skills">Technical Skills</h2>
       <div class="skills-list">
         <div class="skill-row"><strong>Languages &amp; Core:</strong> C#, OOP, Data Structures &amp; Algorithms, Design Patterns (State Machine, Observer, Object Pooling), Assembly Definitions, Typed Event Bus.</div>
-        <div class="skill-row"><strong>Unity Engine:</strong> Unity 6 LTS, URP (2D/3D), UI Toolkit (UXML/USS), uGUI, 2D/3D Physics, ScriptableObjects, Cinemachine, Animator, NavMesh, OpenXR &amp; XR Interaction Toolkit.</div>
-        <div class="skill-row"><strong>Backend &amp; Tools:</strong> Supabase, Firebase Analytics, Unity IAP, Unity Localization, Git / GitLab, Android IL2CPP Builds (<code>.aab</code>), Blender (basic).</div>
+        <div class="skill-row"><strong>Unity Engine:</strong> Unity 6 LTS, URP (2D/3D), UI Toolkit (UXML/USS), uGUI, Unity Editor Tooling, 2D/3D Physics, ScriptableObjects, Cinemachine 3, DOTween, Animator, NavMesh, OpenXR &amp; XR Interaction Toolkit.</div>
+        <div class="skill-row"><strong>Backend &amp; Tools:</strong> Supabase, Firebase Analytics, AdMob (Google Mobile Ads) &amp; UMP GDPR, Unity IAP, Unity Localization, NUnit, Git, Android IL2CPP Builds (<code>.aab</code>), Blender (basic).</div>
       </div>
     </section>
 
@@ -51,13 +53,13 @@
             <span class="item-date">12/2026</span>
           </div>
           <div class="tech-line">
-            <strong>2D Mobile Puzzle (Android)</strong> | Unity 6, C#, 2D URP, UI Toolkit, Unity IAP, Blender
+            <strong>2D Mobile Puzzle (Android)</strong> | Unity 6, C#, 2D URP, UI Toolkit, AdMob v11.8, Unity IAP, NUnit
           </div>
           <ul class="bullet-list">
-            <li>Separated gameplay logic into pure C# assemblies with command/event messaging to keep views decoupled.</li>
-            <li>Built the conveyor-shooter puzzle loop, UI Toolkit menus, and local JSON save/load system.</li>
-            <li>Implemented JSON-based level loading across 100 stages with 5 gimmicks, 3 boosters, and pixel-art albums.</li>
-            <li>Used <code>ObjectPool&lt;T&gt;</code> to hold 60 FPS on Android, integrated Unity IAP/GDPR, and built a 57 MB <code>.aab</code>.</li>
+            <li>Split codebase into 5 Assembly Definitions with a pure C# core (<code>noEngineReferences</code>) using command/event messaging to decouple gameplay from Unity views.</li>
+            <li>Built conveyor-shooter puzzle loop, symmetrical UI Toolkit HUD, 5 gimmicks, 3 boosters, 5 pixel albums, and SHA-256 JSON saves (v1–v5).</li>
+            <li>Wrote a PNG-to-JSON Editor tool generating 100 solver-verified levels with 160ms input buffering, adaptive BGM, 69 NUnit tests, and 18 PlayMode audits.</li>
+            <li>Integrated Google Mobile Ads v11.8 (Rewarded/Interstitial) + UMP GDPR and Unity IAP (5 SKUs); pooled projectiles/VFX via <code>ObjectPool&lt;T&gt;</code> into a 57 MB IL2CPP <code>.aab</code>.</li>
           </ul>
         </article>
 
@@ -66,7 +68,7 @@
             <div>
               <span class="item-title">Tran Yeu Viet Su - VietVR Defense (Capstone Project)</span>
               <span class="sep">|</span>
-              <span class="item-subtitle">Unity Developer</span>
+              <span class="item-subtitle">Unity Developer (Team of 5)</span>
             </div>
             <span class="item-date">06/2026 – 12/2026</span>
           </div>
@@ -74,10 +76,10 @@
             <strong>VR Tower Defense &amp; FPS Combat</strong> | Unity 6, C#, URP, OpenXR, Supabase, Firebase
           </div>
           <ul class="bullet-list">
-            <li>Developed VR tower defense gameplay, 3-tier tower upgrades, and 8 first-person weapons with a student team.</li>
-            <li>Built 9-slice menus, an enemy/tower library, a VR wrist weapon wheel, and VI/EN localization.</li>
-            <li>Integrated Supabase for cloud saves and Meta Quest / SteamVR login, plus a local-first shop and Firebase Analytics.</li>
-            <li>Cut per-frame GC allocations with non-allocating raycasts and <code>MaterialPropertyBlock</code> hit-flash for 90Hz VR.</li>
+            <li>Developed VR tower defense gameplay, in-place 3-tier tower upgrades, 8 first-person weapons, and raised combat eye height (~1.87m) for Meta Quest / SteamVR.</li>
+            <li>Standardized 79 9-slice FantasyUI sprites; redesigned 2-row 8-weapon VR wrist wheel (opaque backing, <code>sortingOrder &gt;= 200</code>), 9-enemy library, and VI/EN localization.</li>
+            <li>Integrated Supabase cloud saves, Meta Quest / SteamVR auto-login, a local-first shop, and Firebase Analytics.</li>
+            <li>Cut per-frame GC allocations with <code>SphereCastNonAlloc</code> and <code>MaterialPropertyBlock</code> hit-flash; fixed Meta ISDK canvas memory leaks targeting 90Hz VR.</li>
           </ul>
         </article>
 
@@ -86,23 +88,19 @@
             <div>
               <span class="item-title">Treasure Diver: Deep-Sea Expedition</span>
               <span class="sep">|</span>
-              <span class="item-subtitle">Main Developer</span>
+              <span class="item-subtitle">Main Developer (Team of 2)</span>
             </div>
-            <span class="item-date">10/2025 – 12/2026</span>
+            <span class="item-date">10/2025 – 12/2025 (Updated 12/2026)</span>
           </div>
           <div class="tech-line">
-            <strong>3D Underwater Survival &amp; Extraction</strong> | Unity 6, C#, URP 3D, UI Toolkit, Cinemachine
+            <strong>3D Underwater Survival &amp; Extraction</strong> | Unity 6, C#, URP 3D, UI Toolkit, Cinemachine 3, DOTween
           </div>
           <ul class="bullet-list">
-            <li>Built 3D underwater movement, depth-based oxygen drain, dash/smoke skills, and HFSM shark AI across 12 levels.</li>
-            <li>Replaced reflection calls with a typed event bus and used <code>OverlapSphereNonAlloc</code> for coin pickups.</li>
-            <li>Created 6 UI Toolkit screens, a 3D diver preview using <code>RenderTexture</code>, and a gear upgrade workshop.</li>
-            <li>Optimized 3D scenes with LOD, Occlusion Culling, and SRP Batcher for smooth performance.</li>
+            <li>Built 3D underwater movement, depth-based oxygen/fog, Hydro-Dash, Smoke Bomb, and 5 HFSM shark archetypes across 12 levels and 4 biomes.</li>
+            <li>Replaced reflection calls with a typed event bus; added <code>OverlapSphereNonAlloc</code> coin pickups, 15 Hz zero-GC shark sonar, and backward-compatible dual saves.</li>
+            <li>Built 6 UI Toolkit screens with dynamic <code>SafeAreaContainer</code>, shared <code>RenderTexture</code> 3D preview, URP 3D icon/diorama bakers, and 43-point UI click regression tests.</li>
+            <li>Applied LOD, Occlusion Culling, GPU Instancing, and SRP Batcher to reduce draw calls and overdraw in dense 3D underwater scenes.</li>
           </ul>
-          <div class="project-links">
-            <span><strong>Source:</strong> <a href="https://gitlab.com/cquyet033/treasurediver">https://gitlab.com/cquyet033/treasurediver</a></span>
-            <span><strong>Demo:</strong> <a href="https://youtu.be/dvkIm3zEfVY">https://youtu.be/dvkIm3zEfVY</a></span>
-          </div>
         </article>
       </div>
     </section>

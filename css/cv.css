@@ -15,18 +15,18 @@ body {
   background: #ffffff;
   color: #1f2937;
   font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  font-size: 9.55pt;
-  line-height: 1.42;
+  font-size: 9.15pt;
+  line-height: 1.36;
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
 }
 
 .page {
   width: 210mm;
-  padding: 12mm 14mm 11mm 14mm;
+  padding: 10mm 13.5mm 9.5mm 13.5mm;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 header {
@@ -63,8 +63,8 @@ h1 {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 4px 10px;
-  font-size: 8.8pt;
+  gap: 2px 0;
+  font-size: 8.65pt;
   color: #374151;
 }
 
@@ -115,7 +115,7 @@ h2 {
 .project-list {
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 7px;
 }
 
 .project-item {

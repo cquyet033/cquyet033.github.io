@@ -2,6 +2,7 @@
   "use strict";
 
   const ARROW_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>`;
+  const PLAY_SVG = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5z"/></svg>`;
   const STORAGE_KEY = "portfolio_lang";
 
   const caseListEl = document.getElementById("projects-root");
@@ -54,9 +55,14 @@
   }
 
   function renderCaseChapter(project, dict) {
-    const linksHtml = (project.links || [])
-      .map((l) => `<a class="btn ${l.primary ? "btn-ink" : "btn-outline"}" href="${l.url}" target="_blank" rel="noopener noreferrer">${l.label} ${ARROW_SVG}</a>`)
-      .join("");
+    const demoBtn = project.demoVideo
+      ? `<button type="button" class="btn btn-ink" data-play-demo="${project.id}">${PLAY_SVG} ${project.demoVideo.label}</button>`
+      : "";
+    const linksHtml =
+      demoBtn +
+      (project.links || [])
+        .map((l) => `<a class="btn ${l.primary ? "btn-ink" : "btn-outline"}" href="${l.url}" target="_blank" rel="noopener noreferrer">${l.label} ${ARROW_SVG}</a>`)
+        .join("");
     const specsHtml = project.specs
       .map((r) => `<div class="spec-row"><span class="spec-label">${r.label}</span><span class="spec-value">${r.value}</span></div>`)
       .join("");
@@ -90,6 +96,12 @@
 
   function bindGalleries(projects) {
     const byId = new Map(projects.map((p) => [p.id, p]));
+    document.querySelectorAll("[data-play-demo]").forEach((btn) => {
+      const project = byId.get(btn.dataset.playDemo);
+      if (project?.demoVideo) {
+        btn.addEventListener("click", () => window.PortfolioLightbox?.openVideo(project.demoVideo));
+      }
+    });
     document.querySelectorAll("[data-gallery]").forEach((board) => {
       const project = byId.get(board.dataset.gallery);
       if (!project) return;

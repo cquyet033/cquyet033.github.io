@@ -81,6 +81,7 @@ h2 {
 .ledger-item small { display: block; font-family: "JetBrains Mono", monospace; font-size: 7pt; text-transform: uppercase; color: #686660; }
 .ledger-item strong { font-size: 9.1pt; color: #141413; }
 .cover-contact { margin-top: 12px; font-size: 8.5pt; color: #3f3e3a; line-height: 1.5; }
+.cover-contact a { color: #1d4ed8; text-decoration: none; }
 
 .cover-gallery {
   background: #eeece4;
