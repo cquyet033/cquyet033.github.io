@@ -87,13 +87,13 @@
 .lang-btn.is-active { background: var(--ink); color: #ffffff; }
 
 /* Editorial Hero */
-.hero { padding: 56px 0 44px; }
+.hero { padding: 48px 0 44px; }
 
 .hero-top {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
   gap: 44px;
-  align-items: end;
+  align-items: start;
   padding-bottom: 34px;
   border-bottom: 1px solid var(--rule);
 }
@@ -110,15 +110,16 @@
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(2.4rem, 4.8vw, 3.85rem);
+  font-size: clamp(2.15rem, 3.7vw, 3.15rem);
   font-weight: 700;
-  letter-spacing: -0.04em;
-  line-height: 1.05;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  text-wrap: balance;
   color: var(--ink);
 }
 
-.hero-summary { display: flex; flex-direction: column; gap: 20px; }
-.hero-bio { font-size: 0.98rem; color: var(--ink-secondary); line-height: 1.65; }
+.hero-summary { display: flex; flex-direction: column; gap: 18px; padding-top: 4px; }
+.hero-bio { font-size: 0.97rem; color: var(--ink-secondary); line-height: 1.62; }
 .hero-cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 
 /* Spec Ledger Strip (replaces generic 4-box KPI slop) */
