@@ -62,12 +62,12 @@
       { label: "Engine", value: "Unity 6 (6000.3.10f1) · URP · OpenXR" },
       { label: "Nền tảng", value: "Meta Quest 2/3/Pro · SteamVR" },
       { label: "Backend", value: "Supabase SDK · Meta/Steam Auth · Firebase" },
-      { label: "Hệ thống chính", value: "79 Sprite 9-Slice · 8 Vũ khí VR · 4 Boss" }
+      { label: "Hệ thống chính", value: "8 Vũ khí VR · Tháp 3 bậc · 4 Boss" }
     ],
     highlights: [
       "<strong>Backend &amp; Đăng nhập:</strong> Tích hợp Supabase đồng bộ hồ sơ và 2 loại tiền tệ, đăng nhập tự động trên Meta Quest, SteamVR, OTP, cửa hàng local-first có bộ lọc danh mục, song ngữ VI/EN hoàn chỉnh và Firebase Analytics.",
-      "<strong>UI 9-Slice VR:</strong> Chuẩn hóa 79 sprite 9-slice FantasyUI (sửa 27 lỗi border zero-center); thiết kế lại bảng chọn 8 vũ khí 2 hàng trên cổ tay có nền đặc (<code>sortingOrder &gt;= 200</code>), thư viện 9 quái và tùy chọn fade-blink giảm say VR.",
-      "<strong>Gameplay &amp; Phản hồi:</strong> Nâng tầm mắt chiến đấu (~1.87m) bao quát đủ 5 làn; thêm liên kích (+30% tốc đánh tháp, +18% sát thương vũ khí), nâng cấp tháp 3 bậc kèm tooltip 3D và rung tay cầm VR 5 mức.",
+      "<strong>UI &amp; Chống say VR:</strong> Xây dựng giao diện 9-slice cho chọn ải (gợi ý Boss, 4 nút I–IV), thư viện chỉ số đủ 9 loại quái và 5 tháp, quân hàm, bảng chọn 8 vũ khí 2 hàng cổ tay (nền đặc chống xuyên 3D) và tùy chọn fade-blink giảm say VR.",
+      "<strong>Gameplay &amp; Phản hồi:</strong> Thêm cơ chế liên kích (+30% tốc đánh tháp, +18% sát thương vũ khí), thẻ bùa 3D giữa trận, nâng cấp tháp 3 bậc kèm tooltip 3D, wave riêng từng màn và rung tay cầm VR 5 mức.",
       "<strong>Tối ưu VR:</strong> Giảm cấp phát GC bằng <code>SphereCastNonAlloc</code>, hiệu ứng hit-flash không tạo rác bằng <code>MaterialPropertyBlock</code> và xử lý lỗi memory leak Meta ISDK qua đủ 4 màn Boss hướng tới VR 90Hz."
     ],
     stackText:

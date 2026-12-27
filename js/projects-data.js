@@ -62,12 +62,12 @@
       { label: "Engine", value: "Unity 6 (6000.3.10f1) · URP · OpenXR" },
       { label: "Platforms", value: "Meta Quest 2/3/Pro · SteamVR" },
       { label: "Backend", value: "Supabase SDK · Meta/Steam Auth · Firebase" },
-      { label: "Key Systems", value: "79 9-Slice Sprites · 8 VR Weapons · 4 Bosses" }
+      { label: "Key Systems", value: "8 VR Weapons · 3-Tier Towers · 4 Bosses" }
     ],
     highlights: [
       "<strong>Backend &amp; Auth:</strong> Integrated Supabase for player profiles and dual-currency sync, automatic login for Meta Quest, SteamVR, and OTP, a local-first shop with category filters, full VI/EN Unity Localization, and Firebase Analytics.",
-      "<strong>9-Slice VR UI:</strong> Standardized 79 FantasyUI 9-slice sprites (fixing 27 zero-center borders); redesigned the 2-row 8-weapon wrist wheel with opaque backing (<code>sortingOrder &gt;= 200</code>), 9-enemy RPG library, and fade-blink VR comfort.",
-      "<strong>Combat &amp; Feel:</strong> Raised combat eye height (~1.87m) across all 5 lanes; added a momentum buff (+30% tower speed, +18% weapon damage), in-place 3-tier tower upgrades with 3D tooltips, and 5-level VR haptics.",
+      "<strong>VR UI &amp; Comfort:</strong> Built 9-slice UI across the campaign map (boss counter tips, I–IV stage buttons), a 9-enemy RPG stat library, player ranks, a redesigned 2-row 8-weapon wrist wheel (anti-clipping backdrop), and VR comfort settings with fade-blink transitions.",
+      "<strong>Combat &amp; Feel:</strong> Added a combat momentum buff (+30% tower speed, +18% weapon damage), 3D in-match buff cards, in-place 3-tier tower upgrades with 3D tooltips, per-stage waves, and 5-level VR haptics.",
       "<strong>VR Optimization:</strong> Reduced per-frame GC allocations using <code>SphereCastNonAlloc</code>, non-allocating hit-flash via <code>MaterialPropertyBlock</code>, and resolving Meta ISDK canvas memory leaks across all 4 boss stages targeting 90Hz VR."
     ],
     stackText:
