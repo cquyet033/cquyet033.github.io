@@ -88,7 +88,7 @@
     id: "treasure-diver",
     category: "3d",
     layout: "landscape",
-    kicker: "3D Mobile Casual · Underwater Survival · 10–12/2025 (Updated 12/2026)",
+    kicker: "3D Mobile Casual · Underwater Survival · 10/2025 – 12/2025",
     title: "Treasure Diver: Deep-Sea Expedition",
     tagline:
       "A 12-level 3D mobile casual underwater survival game across 4 ocean biomes with a live 3D lobby, dynamic SafeArea UI Toolkit, URP icon baking tools, and active skills against patrolling sharks.",

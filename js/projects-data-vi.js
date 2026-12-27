@@ -88,7 +88,7 @@
     id: "treasure-diver",
     category: "3d",
     layout: "landscape",
-    kicker: "3D Mobile Casual · Sinh tồn dưới biển · 10–12/2025 (Cập nhật 12/2026)",
+    kicker: "3D Mobile Casual · Sinh tồn dưới biển · 10/2025 – 12/2025",
     title: "Treasure Diver: Deep-Sea Expedition",
     tagline:
       "Game 3D mobile casual sinh tồn tìm kho báu gồm 12 màn qua 4 vùng biển có sảnh chính 3D trực tiếp, UI Toolkit hỗ trợ SafeArea động, tool render icon 3D trong URP và kỹ năng thoát vây cá mập.",
