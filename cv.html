@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chau Huu Quyet - Intern Unity Developer CV</title>
+  <link rel="stylesheet" href="css/cv.css" />
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div class="header-top">
+        <h1>CHAU HUU QUYET</h1>
+        <div class="role-title">Intern Unity Developer</div>
+      </div>
+      <div class="contact-bar" aria-label="Contact Information">
+        <span class="contact-item"><span class="contact-label">Phone:</span> 0368867450</span>
+        <span class="contact-item"><span class="contact-label">Email:</span> <a href="mailto:cquyet033@gmail.com">cquyet033@gmail.com</a></span>
+        <span class="contact-item"><span class="contact-label">Location:</span> My Dinh, Hanoi</span>
+        <span class="contact-item"><span class="contact-label">DOB:</span> 15/09/2003</span>
+        <span class="contact-item"><span class="contact-label">Portfolio:</span> <a href="https://cquyet033.github.io">cquyet033.github.io</a></span>
+        <span class="contact-item"><span class="contact-label">GitLab:</span> <a href="https://gitlab.com/cquyet033">gitlab.com/cquyet033</a></span>
+      </div>
+    </header>
+
+    <section aria-labelledby="sec-summary">
+      <h2 id="sec-summary">Summary</h2>
+      <p class="summary-text">
+        Final-year Game Programming student at FPT Polytechnic (GPA 3.67/4.0), available for a full-time Unity Developer Internship. Hands-on experience building 2D/3D mobile and OpenXR VR games in Unity 6 (C#), with solid OOP fundamentals, UI Toolkit, optimization, and Android builds.
+      </p>
+    </section>
+
+    <section aria-labelledby="sec-skills">
+      <h2 id="sec-skills">Technical Skills</h2>
+      <div class="skills-list">
+        <div class="skill-row"><strong>Languages &amp; Core:</strong> C#, OOP, Data Structures &amp; Algorithms, Design Patterns (State Machine, Observer, Object Pooling), Assembly Definitions, NUnit &amp; PlayMode Testing.</div>
+        <div class="skill-row"><strong>Unity Engine:</strong> Unity 6 LTS, URP (2D/3D), UI Toolkit (UXML/USS), uGUI, 2D/3D Physics, ScriptableObjects, Cinemachine, Animator, NavMesh, OpenXR &amp; XR Interaction Toolkit.</div>
+        <div class="skill-row"><strong>Backend &amp; Tools:</strong> Supabase, Firebase Analytics, Unity IAP, Unity Localization, Git / GitLab, Unity Editor Scripting, Android IL2CPP Builds (<code>.aab</code>), Blender (basic).</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="sec-projects">
+      <h2 id="sec-projects">Projects</h2>
+      <div class="project-list">
+        <article class="project-item">
+          <div class="item-header">
+            <div>
+              <span class="item-title">Critter Pixel Flow</span>
+              <span class="sep">|</span>
+              <span class="item-subtitle">Solo Developer</span>
+            </div>
+            <span class="item-date">12/2026</span>
+          </div>
+          <div class="tech-line">
+            <strong>2D Mobile Puzzle (Android)</strong> | Unity 6, C#, 2D URP, UI Toolkit, Unity IAP, Blender
+          </div>
+          <ul class="bullet-list">
+            <li>Separated gameplay logic into pure C# assemblies and covered core mechanics with 64 NUnit tests.</li>
+            <li>Built the conveyor-shooter puzzle loop, UI Toolkit menus, and local JSON save/load system.</li>
+            <li>Wrote a Unity Editor script to convert PNG pixel art into 100 playable JSON levels.</li>
+            <li>Used <code>ObjectPool&lt;T&gt;</code> to hold 60 FPS on Android, integrated Unity IAP/GDPR, and built a 57 MB <code>.aab</code>.</li>
+          </ul>
+        </article>
+
+        <article class="project-item">
+          <div class="item-header">
+            <div>
+              <span class="item-title">Tran Yeu Viet Su - VietVR Defense (Capstone Project)</span>
+              <span class="sep">|</span>
+              <span class="item-subtitle">Unity Developer</span>
+            </div>
+            <span class="item-date">06/2026 – 12/2026</span>
+          </div>
+          <div class="tech-line">
+            <strong>VR Tower Defense &amp; FPS Combat</strong> | Unity 6, C#, URP, OpenXR, Supabase, Firebase
+          </div>
+          <ul class="bullet-list">
+            <li>Developed VR tower defense gameplay, 3-tier tower upgrades, and 8 first-person weapons with a student team.</li>
+            <li>Built 9-slice menus, an enemy/tower library, a VR wrist weapon wheel, and VI/EN localization.</li>
+            <li>Integrated Supabase for cloud saves and Meta Quest / SteamVR login, plus a local-first shop and Firebase Analytics.</li>
+            <li>Cut per-frame GC allocations for smoother VR play and added a mouse-and-keyboard mode for testing in Editor.</li>
+          </ul>
+        </article>
+
+        <article class="project-item">
+          <div class="item-header">
+            <div>
+              <span class="item-title">Treasure Diver: Deep-Sea Expedition</span>
+              <span class="sep">|</span>
+              <span class="item-subtitle">Main Developer</span>
+            </div>
+            <span class="item-date">10/2025 – 12/2026</span>
+          </div>
+          <div class="tech-line">
+            <strong>3D Underwater Survival &amp; Extraction</strong> | Unity 6, C#, URP 3D, UI Toolkit, Cinemachine
+          </div>
+          <ul class="bullet-list">
+            <li>Built 3D underwater movement, depth-based oxygen drain, dash/smoke skills, and HFSM shark AI across 12 levels.</li>
+            <li>Replaced reflection calls with a typed event bus and used <code>OverlapSphereNonAlloc</code> for coin pickups.</li>
+            <li>Created 6 UI Toolkit screens, a <code>RenderTexture</code> 3D diver preview, and Editor scripts to render 3D gear icons.</li>
+            <li>Optimized 3D scenes with LOD, Occlusion Culling, and SRP Batcher for smooth performance.</li>
+          </ul>
+          <div class="project-links">
+            <span><strong>Source:</strong> <a href="https://gitlab.com/cquyet033/treasurediver">https://gitlab.com/cquyet033/treasurediver</a></span>
+            <span><strong>Demo:</strong> <a href="https://youtu.be/dvkIm3zEfVY">https://youtu.be/dvkIm3zEfVY</a></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="sec-education">
+      <h2 id="sec-education">Education</h2>
+      <div class="item-header">
+        <div>
+          <span class="item-title">FPT Polytechnic College</span>
+          <span class="sep">|</span>
+          <span class="item-subtitle">Game Programming</span>
+        </div>
+        <span class="item-date">01/2025 – 01/2027</span>
+      </div>
+      <div class="edu-meta">
+        <span>Current GPA: <strong>3.67 / 4.0</strong></span>
+      </div>
+    </section>
+
+    <section aria-labelledby="sec-references">
+      <h2 id="sec-references">Reference</h2>
+      <div class="ref-line">
+        <strong>Mr. Nguyen Viet Lap</strong>, Head of Game Development Department
+        <span class="sep">|</span> Phone: 0904 849 737
+        <span class="sep">|</span> Email: <a href="mailto:lapnv6@fe.edu.vn">lapnv6@fe.edu.vn</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

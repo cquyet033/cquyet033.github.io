@@ -1,0 +1,229 @@
+/* Top Editorial Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(246, 245, 240, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.nav-bar {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.98rem;
+  letter-spacing: -0.01em;
+}
+
+.brand-tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  letter-spacing: 0.04em;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 0;
+  transition: color 180ms var(--ease);
+}
+
+.nav-links a span {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.nav-links a:hover { color: var(--accent); }
+.nav-links a em { font-style: normal; }
+.nav-actions { display: flex; align-items: center; gap: 10px; }
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-xs);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.lang-btn {
+  min-height: 36px;
+  padding: 0 10px;
+  border: 0;
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: background-color 160ms var(--ease), color 160ms var(--ease);
+}
+
+.lang-btn:hover { color: var(--ink); }
+.lang-btn.is-active { background: var(--ink); color: #ffffff; }
+
+/* Editorial Hero */
+.hero { padding: 56px 0 44px; }
+
+.hero-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  gap: 44px;
+  align-items: end;
+  padding-bottom: 34px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.hero-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 4.8vw, 3.85rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  color: var(--ink);
+}
+
+.hero-summary { display: flex; flex-direction: column; gap: 20px; }
+.hero-bio { font-size: 0.98rem; color: var(--ink-secondary); line-height: 1.65; }
+.hero-cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+
+/* Spec Ledger Strip (replaces generic 4-box KPI slop) */
+.hero-ledger {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-bottom: 1px solid var(--rule);
+}
+
+.ledger-cell {
+  padding: 16px 18px 16px 0;
+  border-right: 1px solid var(--rule);
+  margin-right: 18px;
+}
+
+.ledger-cell:last-child { border-right: 0; margin-right: 0; padding-right: 0; }
+
+.ledger-key {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+
+.ledger-val {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* Studio Contact Sheet (3-project editorial index strip) */
+.contact-sheet {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.sheet-card { display: flex; flex-direction: column; gap: 10px; cursor: pointer; text-align: left; }
+
+.sheet-matte {
+  background: var(--matte);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  aspect-ratio: 16 / 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: border-color 200ms var(--ease), background-color 200ms var(--ease);
+}
+
+.sheet-card:hover .sheet-matte { border-color: var(--ink); background: var(--matte-deep); }
+
+.sheet-matte img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(20, 20, 19, 0.1);
+}
+
+.sheet-matte--portrait { gap: 8px; padding: 10px 16px; }
+.sheet-matte--portrait img { width: auto; height: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 6px; }
+.sheet-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.sheet-title { font-family: var(--font-display); font-size: 0.95rem; font-weight: 700; color: var(--ink); }
+.sheet-sub { font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-muted); }
+
+/* Filter Tabs (clean underlined editorial bar, no pill soup) */
+.filter-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.filter-tab {
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  color: var(--ink-secondary);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease), border-color 180ms var(--ease);
+}
+
+.filter-tab:hover { border-color: var(--ink); color: var(--ink); }
+.filter-tab.is-active { background: var(--ink); border-color: var(--ink); color: #ffffff; }
+
+@media (max-width: 960px) {
+  .hero-top, .contact-sheet { grid-template-columns: 1fr; }
+  .hero-top { gap: 24px; }
+  .hero-ledger { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ledger-cell:nth-child(2n) { border-right: 0; margin-right: 0; }
+  .ledger-cell:nth-child(-n + 2) { border-bottom: 1px solid var(--rule); }
+  .nav-links { display: none; }
+}
+
+@media (max-width: 640px) {
+  .brand-tag { display: none; }
+  .nav-actions .btn { padding: 0 11px; font-size: 0.8rem; min-height: 36px; }
+  .hero { padding: 36px 0 32px; }
+  .hero-ledger { grid-template-columns: 1fr; }
+  .ledger-cell { border-right: 0; margin-right: 0; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  .ledger-cell:last-child { border-bottom: 0; }
+}

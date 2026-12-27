@@ -1,0 +1,238 @@
+/* Editorial Case Study Chapters */
+.case-list {
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+}
+
+.case-chapter {
+  border-top: 1px solid var(--rule);
+  padding-top: 32px;
+}
+
+.case-chapter:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.case-chapter.is-hidden {
+  display: none;
+}
+
+.case-header {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: start;
+  margin-bottom: 24px;
+}
+
+.case-num {
+  font-family: var(--font-mono);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink-muted);
+  letter-spacing: -0.04em;
+}
+
+.case-title-group {
+  min-width: 0;
+}
+
+.case-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+
+.case-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.case-lead {
+  margin-top: 8px;
+  font-size: 0.96rem;
+  color: var(--ink-secondary);
+  max-width: 740px;
+}
+
+.case-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Curated Gallery Matte (warm archival mounting board) */
+.gallery-board {
+  background: var(--matte);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  margin-bottom: 26px;
+}
+
+/* Portrait Mobile Gallery (Critter Pixel Flow) */
+.portrait-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 290px) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.portrait-primary {
+  background: var(--surface);
+  padding: 10px;
+  border-radius: 22px;
+  border: 1px solid var(--rule);
+  box-shadow: var(--shadow-print);
+  cursor: zoom-in;
+  transition: box-shadow 220ms var(--ease), border-color 220ms var(--ease);
+}
+
+.portrait-primary:hover {
+  border-color: var(--ink);
+  box-shadow: var(--shadow-hover);
+}
+
+.portrait-primary img {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  background: var(--paper);
+  border-radius: 14px;
+}
+
+.portrait-side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.stage-note {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.stage-note-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.96rem;
+  color: var(--ink);
+}
+
+.stage-note-desc {
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+  margin-top: 3px;
+}
+
+.zoom-chip {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+  padding: 4px 8px;
+  border-radius: var(--radius-xs);
+  background: var(--accent-soft);
+}
+
+.portrait-thumbs {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.portrait-thumbs--grid4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* Landscape Gallery (VietVR 5:3 & Treasure Diver 19:9 uncropped) */
+.landscape-showcase {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.landscape-primary {
+  background: var(--surface);
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--rule);
+  box-shadow: var(--shadow-print);
+  cursor: zoom-in;
+  transition: border-color 220ms var(--ease), box-shadow 220ms var(--ease);
+}
+
+.landscape-primary:hover {
+  border-color: var(--ink);
+  box-shadow: var(--shadow-hover);
+}
+
+.landscape-primary img {
+  width: 100%;
+  height: auto;
+  max-height: 560px;
+  object-fit: contain;
+  background: var(--paper);
+  border-radius: 4px;
+}
+
+.landscape-thumbs {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.landscape-thumbs--grid4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.thumb-tile {
+  background: var(--surface);
+  padding: 4px;
+  border-radius: 6px;
+  border: 1.5px solid var(--rule);
+  opacity: 0.76;
+  cursor: pointer;
+  transition: opacity 180ms var(--ease), border-color 180ms var(--ease);
+}
+
+.thumb-tile:hover {
+  opacity: 1;
+  border-color: var(--ink-muted);
+}
+
+.thumb-tile.is-active {
+  opacity: 1;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.14);
+}
+
+.thumb-tile img {
+  width: 100%;
+  aspect-ratio: 16 / 9.5;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.thumb-tile--portrait img {
+  aspect-ratio: 9 / 16;
+}

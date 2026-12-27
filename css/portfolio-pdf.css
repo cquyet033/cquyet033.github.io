@@ -1,0 +1,159 @@
+@page { size: A4 landscape; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background: #f6f5f0;
+  color: #141413;
+  font-family: "Be Vietnam Pro", "Segoe UI", sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+code {
+  font-family: "JetBrains Mono", Consolas, monospace;
+  font-size: 0.86em;
+  background: #eeece4;
+  color: #141413;
+  padding: 1px 4px;
+  border-radius: 3px;
+}
+
+.slide {
+  width: 297mm;
+  height: 210mm;
+  padding: 12.5mm 15mm 10.5mm;
+  page-break-after: always;
+  break-after: page;
+  background: #f6f5f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.slide:last-child { page-break-after: auto; break-after: auto; }
+
+.slide-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1.8px solid #141413;
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+
+.eyebrow {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 8.3pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #1d4ed8;
+}
+
+.page-tag { font-family: "JetBrains Mono", monospace; font-size: 8.2pt; color: #686660; font-weight: 600; }
+
+h1 {
+  font-family: "Space Grotesk", "Be Vietnam Pro", sans-serif;
+  font-size: 30.5pt;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: #141413;
+}
+
+h2 {
+  font-family: "Space Grotesk", "Be Vietnam Pro", sans-serif;
+  font-size: 17.5pt;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: #141413;
+}
+
+.cover-grid { display: grid; grid-template-columns: 1.04fr 1.18fr; gap: 20px; align-items: center; flex: 1; }
+.kicker { font-family: "JetBrains Mono", monospace; font-size: 8.2pt; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: #686660; margin-bottom: 8px; }
+.lead { margin-top: 10px; font-size: 9.6pt; color: #3f3e3a; line-height: 1.5; }
+
+.ledger { margin-top: 14px; display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid #dcd9cf; border-bottom: 1px solid #dcd9cf; }
+.ledger-item { padding: 8px 10px 8px 0; border-bottom: 1px solid #dcd9cf; }
+.ledger-item:nth-last-child(-n + 2) { border-bottom: 0; }
+.ledger-item small { display: block; font-family: "JetBrains Mono", monospace; font-size: 7pt; text-transform: uppercase; color: #686660; }
+.ledger-item strong { font-size: 9.1pt; color: #141413; }
+.cover-contact { margin-top: 12px; font-size: 8.5pt; color: #3f3e3a; line-height: 1.5; }
+
+.cover-gallery {
+  background: #eeece4;
+  border: 1px solid #dcd9cf;
+  border-radius: 10px;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: 1.32fr 0.72fr;
+  gap: 10px;
+  height: 138mm;
+}
+
+.cover-stack { display: flex; flex-direction: column; gap: 10px; height: 100%; }
+
+.print-frame {
+  background: #ffffff;
+  border: 1px solid #dcd9cf;
+  border-radius: 7px;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-height: 0;
+}
+
+.print-frame img { width: 100%; flex: 1; min-height: 0; object-fit: cover; border-radius: 4px; display: block; }
+.print-frame--contain img { object-fit: contain; background: #0b192c; }
+.print-frame--paper img { object-fit: contain; background: #f6f5f0; }
+.print-cap { font-family: "JetBrains Mono", monospace; font-size: 7pt; font-weight: 600; color: #3f3e3a; display: flex; justify-content: space-between; }
+
+.case-grid { display: grid; grid-template-columns: 1.32fr 0.9fr; gap: 15px; flex: 1; align-items: center; }
+.matte-board { background: #eeece4; border: 1px solid #dcd9cf; border-radius: 10px; padding: 9px; }
+.phones-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+
+.phone-print { background: #ffffff; border: 1px solid #dcd9cf; border-radius: 12px; padding: 5px; display: flex; flex-direction: column; gap: 5px; }
+.phone-print img { width: 100%; aspect-ratio: 9 / 16; object-fit: contain; border-radius: 8px; background: #f6f5f0; }
+.phone-print span { text-align: center; font-family: "JetBrains Mono", monospace; font-size: 7pt; font-weight: 600; color: #3f3e3a; }
+
+.landscape-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.landscape-grid .span-2 { grid-column: 1 / -1; }
+.landscape-grid .span-2 img { height: 75mm; }
+.landscape-grid .sub-shot img { height: 45mm; }
+
+.info-panel {
+  background: #ffffff;
+  border: 1px solid #dcd9cf;
+  border-radius: 10px;
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  max-height: 150mm;
+}
+
+.meta-line { font-family: "JetBrains Mono", monospace; font-size: 7.4pt; font-weight: 600; color: #1d4ed8; margin-bottom: 4px; }
+.desc-sm { font-size: 8.4pt; color: #3f3e3a; margin-top: 4px; line-height: 1.4; }
+.bullets { list-style: none; margin-top: 8px; display: flex; flex-direction: column; gap: 5px; }
+.bullets li { position: relative; padding-left: 12px; font-size: 8.05pt; color: #3f3e3a; line-height: 1.38; }
+.bullets li::before { content: "—"; position: absolute; left: 0; top: 0; color: #1d4ed8; font-weight: 700; }
+.bullets strong { color: #141413; }
+
+.spec-footer { margin-top: 8px; padding-top: 7px; border-top: 1px solid #dcd9cf; font-family: "JetBrains Mono", monospace; font-size: 7.15pt; color: #686660; line-height: 1.5; }
+.spec-footer a { color: #1d4ed8; text-decoration: none; }
+
+.slide-footer {
+  margin-top: 7px;
+  padding-top: 6px;
+  border-top: 1px solid #dcd9cf;
+  display: flex;
+  justify-content: space-between;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 7.4pt;
+  color: #686660;
+}

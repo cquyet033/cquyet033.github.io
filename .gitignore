@@ -1,0 +1,12 @@
+# System & temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+.headless-profile/
+scratch/
+
+# Local tooling & unused local assets (keep out of public GitHub Pages repo)
+.agents/
+AGENTS.md
+assets/profile/
