@@ -13,7 +13,7 @@
       poster: "assets/critter-pixel-flow/02_gameplay.webp",
       label: "Watch Demo (60s)",
       title: "Critter Pixel Flow — Gameplay Demo (60s)",
-      desc: "In-engine capture: Home, Levels 1–2, Victory, Pixel Albums & Level 40 gimmicks."
+      desc: "60fps capture: Home, Levels 1–2, Victory, Pixel Albums & Level 40 gimmicks."
     },
     specs: [
       { label: "Role", value: "Solo Developer" },
@@ -55,7 +55,7 @@
       poster: "assets/tran-yeu-viet-su/02_fps_crossbow_combat.webp",
       label: "Watch Demo (50s)",
       title: "Tran Yeu Viet Su — VR Gameplay Demo (50s)",
-      desc: "In-engine VR capture: Main Menu, 3D Buff Cards, Tower Upgrades, FPS Combat & Redesigned Wrist Wheel."
+      desc: "60fps VR capture: Main Menu, 3D Buff Cards, Tower Upgrades, FPS Combat & Redesigned Wrist Wheel."
     },
     specs: [
       { label: "Role", value: "Unity Developer (Team of 5 · Systems, UI & Gameplay)" },
@@ -88,16 +88,16 @@
     id: "treasure-diver",
     category: "3d",
     layout: "landscape",
-    kicker: "3D Underwater Survival & Extraction · 10–12/2025 (Updated 12/2026)",
+    kicker: "3D Mobile Casual · Underwater Survival · 10–12/2025 (Updated 12/2026)",
     title: "Treasure Diver: Deep-Sea Expedition",
     tagline:
-      "A 12-level 3D underwater survival and extraction game across 4 ocean biomes with a live 3D lobby, dynamic SafeArea UI Toolkit, URP icon baking tools, and active skills against patrolling sharks.",
+      "A 12-level 3D mobile casual underwater survival game across 4 ocean biomes with a live 3D lobby, dynamic SafeArea UI Toolkit, URP icon baking tools, and active skills against patrolling sharks.",
     demoVideo: {
       src: "assets/videos/treasure-diver-demo.mp4",
       poster: "assets/treasurediver/03_gameplay_hud_action.webp",
       label: "Watch Demo (69s)",
       title: "Treasure Diver — Gameplay Demo (69s)",
-      desc: "In-engine capture: Live 3D Lobby, Leaderboard, Dive Gear Workshop, Underwater Extraction & 3-Star Victory."
+      desc: "60fps capture: Live 3D Lobby, Leaderboard, Dive Gear Workshop, Underwater Extraction & 3-Star Victory."
     },
     specs: [
       { label: "Role", value: "Main Developer (Team of 2)" },

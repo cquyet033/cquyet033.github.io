@@ -13,7 +13,7 @@
       poster: "assets/critter-pixel-flow/02_gameplay.webp",
       label: "Xem Demo (60s)",
       title: "Critter Pixel Flow — Gameplay Demo (60s)",
-      desc: "Quay trực tiếp in-engine: Home, Màn 1–2, Chiến thắng, Album tranh & Màn 40."
+      desc: "Quay trực tiếp 60fps: Home, Màn 1–2, Chiến thắng, Album tranh & Màn 40."
     },
     specs: [
       { label: "Vai trò", value: "Solo Developer" },
@@ -55,7 +55,7 @@
       poster: "assets/tran-yeu-viet-su/02_fps_crossbow_combat.webp",
       label: "Xem Demo (50s)",
       title: "Trấn Yêu Việt Sử — VR Gameplay Demo (50s)",
-      desc: "Quay trực tiếp VR: Sảnh Chính, Thẻ Bùa 3D, Nâng Cấp Tháp, Chiến Đấu FPS & Bảng Vũ Khí Mới."
+      desc: "Quay trực tiếp VR 60fps: Sảnh Chính, Thẻ Bùa 3D, Nâng Cấp Tháp, Chiến Đấu FPS & Bảng Vũ Khí Mới."
     },
     specs: [
       { label: "Vai trò", value: "Unity Developer (Nhóm 5 người · Systems, UI & Gameplay)" },
@@ -88,16 +88,16 @@
     id: "treasure-diver",
     category: "3d",
     layout: "landscape",
-    kicker: "3D Sinh tồn & Khai thác kho báu · 10–12/2025 (Cập nhật 12/2026)",
+    kicker: "3D Mobile Casual · Sinh tồn dưới biển · 10–12/2025 (Cập nhật 12/2026)",
     title: "Treasure Diver: Deep-Sea Expedition",
     tagline:
-      "Game sinh tồn tìm kho báu 3D gồm 12 màn qua 4 vùng biển có sảnh chính 3D trực tiếp, UI Toolkit hỗ trợ SafeArea động, tool render icon 3D trong URP và kỹ năng thoát vây cá mập.",
+      "Game 3D mobile casual sinh tồn tìm kho báu gồm 12 màn qua 4 vùng biển có sảnh chính 3D trực tiếp, UI Toolkit hỗ trợ SafeArea động, tool render icon 3D trong URP và kỹ năng thoát vây cá mập.",
     demoVideo: {
       src: "assets/videos/treasure-diver-demo.mp4",
       poster: "assets/treasurediver/03_gameplay_hud_action.webp",
       label: "Xem Demo (69s)",
       title: "Treasure Diver — Gameplay Demo (69s)",
-      desc: "Quay trực tiếp in-engine: Sảnh 3D, Bảng xếp hạng, Xưởng đồ lặn 3D, Lặn kho báu & Chiến thắng 3 sao."
+      desc: "Quay trực tiếp 60fps: Sảnh 3D, Bảng xếp hạng, Xưởng đồ lặn 3D, Lặn kho báu & Chiến thắng 3 sao."
     },
     specs: [
       { label: "Vai trò", value: "Main Developer (Nhóm 2 người)" },
