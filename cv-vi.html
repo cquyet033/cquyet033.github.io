@@ -27,16 +27,16 @@
     <section aria-labelledby="sec-summary">
       <h2 id="sec-summary">Giới thiệu</h2>
       <p class="summary-text">
-        Sinh viên năm cuối ngành Lập trình Game tại Cao đẳng FPT Polytechnic (GPA 3.67/4.0), sẵn sàng thực tập Full-time ngay tại Hà Nội cho vị trí Unity Developer. Đã xây dựng 3 dự án Unity 6 (C#) (1 solo, 2 dự án nhóm) ở mảng Mobile 2D, OpenXR VR và Mobile 3D Casual, bao gồm gameplay, UI Toolkit, Editor tool, tối ưu, monetization và đóng gói Android.
+        Em là sinh viên ngành Lập trình Game (Cao đẳng FPT Polytechnic), đã hoàn thiện đồ án tốt nghiệp và hiện chỉ chờ nhận bằng nên có thể đi thực tập Full-time ngay tại Hà Nội cho vị trí Unity Developer. Em đã thực hiện 3 dự án Unity 6 (C#) ở mảng Mobile 2D, OpenXR VR và Mobile 3D Casual, trực tiếp làm gameplay, giao diện UI Toolkit, tối ưu hiệu năng, tích hợp SDK và đóng gói build Android.
       </p>
     </section>
 
     <section aria-labelledby="sec-skills">
       <h2 id="sec-skills">Kỹ năng</h2>
       <div class="skills-list">
-        <div class="skill-row"><strong>Ngôn ngữ &amp; Nền tảng:</strong> C#, OOP, Cấu trúc dữ liệu &amp; Giải thuật, Design Patterns (State Machine, Observer, Object Pooling), Assembly Definitions, Typed Event Bus.</div>
-        <div class="skill-row"><strong>Unity Engine:</strong> Unity 6 LTS, URP (2D/3D), UI Toolkit (UXML/USS), uGUI, Unity Editor Tooling, 2D/3D Physics, ScriptableObjects, Cinemachine 3, DOTween, Animator, NavMesh, OpenXR &amp; XR Interaction Toolkit.</div>
-        <div class="skill-row"><strong>Backend &amp; Công cụ:</strong> Supabase, Firebase Analytics, AdMob (Google Mobile Ads) &amp; UMP GDPR, Unity IAP, Unity Localization, NUnit, Git, build Android IL2CPP (<code>.aab</code>), Blender (cơ bản).</div>
+        <div class="skill-row"><strong>Ngôn ngữ &amp; Kiến thức nền:</strong> C#, OOP, Cấu trúc dữ liệu &amp; Giải thuật, Design Patterns (State Machine, Observer, Object Pooling), Assembly Definitions, Event Bus.</div>
+        <div class="skill-row"><strong>Unity Engine:</strong> Unity 6, URP (2D/3D), UI Toolkit (UXML/USS), uGUI, 2D/3D Physics, ScriptableObjects, Cinemachine 3, DOTween, Animator, NavMesh, OpenXR &amp; XR Interaction Toolkit.</div>
+        <div class="skill-row"><strong>Backend &amp; Công cụ:</strong> Supabase, Firebase Analytics, AdMob (Google Mobile Ads) &amp; UMP GDPR, Unity IAP, Unity Localization, Git, build Android (.aab, IL2CPP), Blender (cơ bản).</div>
       </div>
     </section>
 
@@ -53,13 +53,13 @@
             <span class="item-date">12/2026</span>
           </div>
           <div class="tech-line">
-            <strong>2D Mobile Puzzle (Android)</strong> | Unity 6, C#, 2D URP, UI Toolkit, AdMob v11.8, Unity IAP, NUnit
+            <strong>2D Mobile Puzzle (Android)</strong> | Unity 6, C#, 2D URP, UI Toolkit, AdMob, Unity IAP
           </div>
           <ul class="bullet-list">
-            <li>Tách mã nguồn thành 5 Assembly Definitions với lõi thuần C# (<code>noEngineReferences</code>) giao tiếp qua command/event để độc lập với hiển thị Unity.</li>
-            <li>Xây dựng lối chơi băng chuyền bắn khối, HUD UI Toolkit đối xứng, 5 chướng ngại, 3 booster, 5 album tranh và lưu JSON kiểm tra SHA-256 (v1–v5).</li>
-            <li>Viết Editor tool chuyển PNG sang JSON sinh 100 màn có solver kiểm tra, kèm đệm thao tác 160ms, nhạc thích ứng, 69 NUnit test và 18 PlayMode audit.</li>
-            <li>Tích hợp Google Mobile Ads v11.8 (Rewarded/Interstitial) + UMP GDPR và Unity IAP (5 gói); dùng <code>ObjectPool&lt;T&gt;</code> cho đạn/VFX và build IL2CPP <code>.aab</code> 57 MB.</li>
+            <li>Chia code thành 5 Assembly Definitions, tách phần logic game bằng C# riêng khỏi phần hiển thị Unity cho gọn và dễ sửa.</li>
+            <li>Làm lối chơi bắn khối theo băng chuyền, HUD bằng UI Toolkit, 5 loại ô đặc biệt trong màn, 3 booster, 5 album tranh pixel và lưu tiến độ bằng JSON.</li>
+            <li>Viết tool chuyển ảnh PNG sang JSON để tạo nhanh 100 màn chơi có kiểm tra màn giải được; thêm input buffer, rung camera và nhạc nền đổi theo trạng thái màn chơi.</li>
+            <li>Tích hợp quảng cáo AdMob (Rewarded/Interstitial), UMP GDPR và Unity IAP (5 gói); dùng <code>ObjectPool&lt;T&gt;</code> cho đạn/hiệu ứng, load sẵn dữ liệu ở màn Loading và xuất bản Android <code>.aab</code>.</li>
           </ul>
         </article>
 
@@ -76,10 +76,10 @@
             <strong>VR Tower Defense &amp; Chiến đấu FPS</strong> | Unity 6, C#, URP, OpenXR, Supabase, Firebase
           </div>
           <ul class="bullet-list">
-            <li>Phát triển gameplay phòng thủ tháp VR, nâng cấp tháp 3 bậc, 8 vũ khí FPS, thẻ bùa 3D và rung tay cầm 5 mức cho Meta Quest / SteamVR.</li>
-            <li>Xây dựng hệ thống menu 9-slice, thư viện chỉ số 9 quái, bảng 8 vũ khí 2 hàng cổ tay (nền đặc chống xuyên 3D), tùy chọn chống say VR và song ngữ VI/EN.</li>
-            <li>Tích hợp Supabase đồng bộ lưu game, đăng nhập Meta Quest / SteamVR, cửa hàng local-first và Firebase Analytics.</li>
-            <li>Giảm cấp phát bộ nhớ mỗi khung hình bằng <code>SphereCastNonAlloc</code>, hit-flash <code>MaterialPropertyBlock</code> và xử lý memory leak Meta ISDK hướng tới VR 90Hz.</li>
+            <li>Lập trình gameplay phòng thủ tháp VR trên Meta Quest / SteamVR: nâng cấp tháp 3 cấp, 8 vũ khí góc nhìn thứ nhất, cơ chế liên kích, thẻ bùa 3D giữa trận và rung tay cầm.</li>
+            <li>Làm menu chọn ải có gợi ý khắc chế Boss, thư viện thông tin 9 loại quái &amp; 5 tháp, bảng chọn 8 vũ khí ở cổ tay (không bị chồng vào vật thể 3D), làm mờ chuyển cảnh đỡ chóng mặt VR và song ngữ VI/EN.</li>
+            <li>Tích hợp Supabase đồng bộ tài khoản và tiền tệ, đăng nhập Meta Quest / SteamVR, cửa hàng lưu trên máy trước rồi đồng bộ lên server và Firebase Analytics.</li>
+            <li>Tối ưu hiệu năng cho kính VR: giảm rác bộ nhớ mỗi frame bằng <code>SphereCastNonAlloc</code>, hiệu ứng trúng đòn <code>MaterialPropertyBlock</code> và sửa lỗi rò bộ nhớ khi chơi qua 4 màn Boss.</li>
           </ul>
         </article>
 
@@ -96,10 +96,10 @@
             <strong>3D Mobile Casual · Sinh tồn dưới biển</strong> | Unity 6, C#, URP 3D, UI Toolkit, Cinemachine 3, DOTween
           </div>
           <ul class="bullet-list">
-            <li>Xây dựng cơ chế bơi 3D, Oxy/sương mù theo độ sâu, Hydro-Dash, Bom khói và 5 AI cá mập (HFSM) qua 12 màn, 4 vùng biển.</li>
-            <li>Thay gọi Reflection bằng event bus có kiểu rõ ràng; thêm hút vàng <code>OverlapSphereNonAlloc</code>, sonar cá mập 15 Hz không tạo rác và lưu dữ liệu tương thích ngược.</li>
-            <li>Tạo 6 màn UI Toolkit có <code>SafeAreaContainer</code> cho màn hình tai thỏ, khung thợ lặn 3D <code>RenderTexture</code>, Editor tool bake 20 icon 3D và 43 kiểm thử click UI.</li>
-            <li>Áp dụng LOD, Occlusion Culling, GPU Instancing và SRP Batcher để giảm draw calls và overdraw trong cảnh san hô 3D.</li>
+            <li>Làm gameplay bơi lặn 3D qua 12 màn (4 vùng biển): oxy và sương mù thay đổi theo độ sâu, kỹ năng Hydro-Dash, Bom khói và 5 loại AI cá mập (UnityHFSM).</li>
+            <li>Chuyển từ Reflection sang dùng Event Bus để các script giao tiếp rõ ràng hơn; tối ưu hút vàng và quét cá mập bằng <code>OverlapSphereNonAlloc</code>, thêm âm thanh trầm theo độ sâu và đọc lại file save cũ.</li>
+            <li>Dựng 6 màn UI Toolkit hỗ trợ SafeArea cho màn hình tai thỏ, dùng chung khung xem nhân vật 3D (<code>RenderTexture</code>) cho cả sảnh chính và xưởng trang bị.</li>
+            <li>Áp dụng LOD, Occlusion Culling, GPU Instancing và SRP Batcher để giảm draw call và giữ FPS ổn định trong cảnh san hô 3D.</li>
           </ul>
         </article>
       </div>
@@ -116,7 +116,7 @@
         <span class="item-date">01/2025 – 01/2027</span>
       </div>
       <div class="edu-meta">
-        <span>GPA hiện tại: <strong>3.67 / 4.0</strong></span>
+        <span>GPA hiện tại: <strong>3.67 / 4.0</strong> · Đã hoàn thiện đồ án tốt nghiệp, chờ nhận bằng</span>
       </div>
     </section>
 

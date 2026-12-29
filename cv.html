@@ -27,16 +27,16 @@
     <section aria-labelledby="sec-summary">
       <h2 id="sec-summary">Summary</h2>
       <p class="summary-text">
-        Final-year Game Programming student at FPT Polytechnic (GPA 3.67/4.0), available immediately for a full-time on-site Unity Developer Internship in Hanoi. Built 3 Unity 6 (C#) games (1 solo, 2 team projects) across 2D mobile, OpenXR VR, and 3D mobile casual, covering gameplay systems, UI Toolkit, Editor tooling, optimization, monetization, and Android builds.
+        Game Programming student at FPT Polytechnic College who has finished the capstone project and is only waiting for graduation, ready for a full-time on-site Unity Developer internship in Hanoi right away. Built 3 Unity 6 (C#) projects across 2D mobile, OpenXR VR, and 3D mobile casual, working directly on gameplay, UI Toolkit interfaces, performance optimization, SDK integration, and Android builds.
       </p>
     </section>
 
     <section aria-labelledby="sec-skills">
       <h2 id="sec-skills">Technical Skills</h2>
       <div class="skills-list">
-        <div class="skill-row"><strong>Languages &amp; Core:</strong> C#, OOP, Data Structures &amp; Algorithms, Design Patterns (State Machine, Observer, Object Pooling), Assembly Definitions, Typed Event Bus.</div>
-        <div class="skill-row"><strong>Unity Engine:</strong> Unity 6 LTS, URP (2D/3D), UI Toolkit (UXML/USS), uGUI, Unity Editor Tooling, 2D/3D Physics, ScriptableObjects, Cinemachine 3, DOTween, Animator, NavMesh, OpenXR &amp; XR Interaction Toolkit.</div>
-        <div class="skill-row"><strong>Backend &amp; Tools:</strong> Supabase, Firebase Analytics, AdMob (Google Mobile Ads) &amp; UMP GDPR, Unity IAP, Unity Localization, NUnit, Git, Android IL2CPP Builds (<code>.aab</code>), Blender (basic).</div>
+        <div class="skill-row"><strong>Languages &amp; Fundamentals:</strong> C#, OOP, Data Structures &amp; Algorithms, Design Patterns (State Machine, Observer, Object Pooling), Assembly Definitions, Event Bus.</div>
+        <div class="skill-row"><strong>Unity Engine:</strong> Unity 6, URP (2D/3D), UI Toolkit (UXML/USS), uGUI, 2D/3D Physics, ScriptableObjects, Cinemachine 3, DOTween, Animator, NavMesh, OpenXR &amp; XR Interaction Toolkit.</div>
+        <div class="skill-row"><strong>Backend &amp; Tools:</strong> Supabase, Firebase Analytics, AdMob (Google Mobile Ads) &amp; UMP GDPR, Unity IAP, Unity Localization, Git, Android Builds (.aab, IL2CPP), Blender (basic).</div>
       </div>
     </section>
 
@@ -53,13 +53,13 @@
             <span class="item-date">12/2026</span>
           </div>
           <div class="tech-line">
-            <strong>2D Mobile Puzzle (Android)</strong> | Unity 6, C#, 2D URP, UI Toolkit, AdMob v11.8, Unity IAP, NUnit
+            <strong>2D Mobile Puzzle (Android)</strong> | Unity 6, C#, 2D URP, UI Toolkit, AdMob, Unity IAP
           </div>
           <ul class="bullet-list">
-            <li>Split codebase into 5 Assembly Definitions with a pure C# core (<code>noEngineReferences</code>) using command/event messaging to decouple gameplay from Unity views.</li>
-            <li>Built conveyor-shooter puzzle loop, symmetrical UI Toolkit HUD, 5 gimmicks, 3 boosters, 5 pixel albums, and SHA-256 JSON saves (v1–v5).</li>
-            <li>Wrote a PNG-to-JSON Editor tool generating 100 solver-verified levels with 160ms input buffering, adaptive BGM, 69 NUnit tests, and 18 PlayMode audits.</li>
-            <li>Integrated Google Mobile Ads v11.8 (Rewarded/Interstitial) + UMP GDPR and Unity IAP (5 SKUs); pooled projectiles/VFX via <code>ObjectPool&lt;T&gt;</code>, and built a 57 MB IL2CPP <code>.aab</code>.</li>
+            <li>Split the code into 5 Assembly Definitions, keeping pure C# gameplay logic separate from Unity views so it stays clean and easy to fix.</li>
+            <li>Built conveyor block-shooting gameplay, a UI Toolkit HUD, 5 special board mechanics, 3 boosters, 5 pixel-art albums, and JSON progress saving.</li>
+            <li>Wrote a PNG-to-JSON tool to quickly create 100 solvable levels; added input buffering, camera shake, and background music that adapts to stage states.</li>
+            <li>Integrated AdMob (Rewarded/Interstitial), UMP GDPR, and Unity IAP (5 packs); used <code>ObjectPool&lt;T&gt;</code> for projectiles/VFX, preloaded data on the loading screen, and packaged an Android <code>.aab</code> build.</li>
           </ul>
         </article>
 
@@ -76,10 +76,10 @@
             <strong>VR Tower Defense &amp; FPS Combat</strong> | Unity 6, C#, URP, OpenXR, Supabase, Firebase
           </div>
           <ul class="bullet-list">
-            <li>Developed VR tower defense gameplay, 3-tier tower upgrades, 8 first-person weapons, 3D buff cards, and 5-level VR haptics for Meta Quest / SteamVR.</li>
-            <li>Built 9-slice menus, a 9-enemy RPG stat library, a redesigned 2-row 8-weapon VR wrist wheel (anti-clipping backdrop), comfort toggles, and VI/EN localization.</li>
-            <li>Integrated Supabase cloud saves, Meta Quest / SteamVR auto-login, a local-first shop, and Firebase Analytics.</li>
-            <li>Cut per-frame GC allocations with <code>SphereCastNonAlloc</code> and <code>MaterialPropertyBlock</code> hit-flash; fixed Meta ISDK canvas memory leaks targeting 90Hz VR.</li>
+            <li>Programmed VR tower defense gameplay on Meta Quest / SteamVR: 3-level tower upgrades, 8 first-person weapons, combo buffs, mid-match 3D buff cards, and controller haptics.</li>
+            <li>Built a stage-select menu with boss counter hints, a 9-enemy and 5-tower library, a wrist-mounted 8-weapon menu (prevented clipping into 3D objects), fade transitions for VR comfort, and VI/EN localization.</li>
+            <li>Integrated Supabase for account and currency sync, Meta Quest / SteamVR login, an offline-first shop that syncs to the server, and Firebase Analytics.</li>
+            <li>Optimized VR performance: reduced per-frame memory allocations with <code>SphereCastNonAlloc</code>, used <code>MaterialPropertyBlock</code> for hit-flash effects, and fixed memory leaks across all 4 boss stages.</li>
           </ul>
         </article>
 
@@ -96,10 +96,10 @@
             <strong>3D Mobile Casual · Underwater Survival</strong> | Unity 6, C#, URP 3D, UI Toolkit, Cinemachine 3, DOTween
           </div>
           <ul class="bullet-list">
-            <li>Built 3D underwater movement, depth-based oxygen/fog, Hydro-Dash, Smoke Bomb, and 5 HFSM shark archetypes across 12 levels and 4 biomes.</li>
-            <li>Replaced reflection calls with a typed event bus; added <code>OverlapSphereNonAlloc</code> coin pickups, 15 Hz zero-GC shark sonar, and backward-compatible dual saves.</li>
-            <li>Built 6 UI Toolkit screens with dynamic <code>SafeAreaContainer</code>, shared <code>RenderTexture</code> 3D preview, URP 3D icon/diorama bakers, and 43-point UI click regression tests.</li>
-            <li>Applied LOD, Occlusion Culling, GPU Instancing, and SRP Batcher to cut draw calls and overdraw in 3D underwater scenes.</li>
+            <li>Built 3D diving gameplay across 12 levels (4 ocean zones) with depth-based oxygen and fog, Hydro-Dash, Smoke Bomb, and 5 shark AI types (UnityHFSM).</li>
+            <li>Moved from Reflection to an Event Bus so scripts communicate more clearly; optimized coin pickup and shark detection with <code>OverlapSphereNonAlloc</code>, added depth-muffled audio, and kept old save compatibility.</li>
+            <li>Built 6 UI Toolkit screens with SafeArea support for notched displays, sharing a 3D character preview (<code>RenderTexture</code>) across both the lobby and gear workshop.</li>
+            <li>Applied LOD, Occlusion Culling, GPU Instancing, and SRP Batcher to reduce draw calls and keep FPS steady in 3D coral scenes.</li>
           </ul>
         </article>
       </div>
@@ -116,7 +116,7 @@
         <span class="item-date">01/2025 – 01/2027</span>
       </div>
       <div class="edu-meta">
-        <span>Current GPA: <strong>3.67 / 4.0</strong></span>
+        <span>Current GPA: <strong>3.67 / 4.0</strong> · Capstone completed, awaiting graduation</span>
       </div>
     </section>
 
